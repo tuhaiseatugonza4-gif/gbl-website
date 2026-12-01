@@ -1,0 +1,103 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Donate | Green Circular Lab</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;font-family:Arial,sans-serif;background:#f4f8f4;color:#26352b;line-height:1.7}
+header,footer{background:#075b35;color:white;text-align:center;padding:25px}
+nav{background:#064326;text-align:center;padding:14px}
+nav a{color:white;text-decoration:none;margin:8px;font-weight:bold;display:inline-block}
+.hero{background:linear-gradient(120deg,#075b35,#4b9c48);color:white;text-align:center;padding:65px 20px}
+.hero h2{font-size:36px}
+.container{max-width:1050px;margin:auto;padding:25px 18px}
+.section{background:white;padding:25px;margin-bottom:22px;border-radius:10px}
+h2{color:#08743f}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:18px}
+.tile{background:#f2f8f1;padding:20px;border-radius:8px;border-top:4px solid #198754}
+.button{display:inline-block;background:#f0d45a;color:#183b25;padding:13px 24px;text-decoration:none;font-weight:bold;border-radius:6px}
+.notice{background:#fff5d9;border-left:5px solid #d49b16;padding:18px}
+a{color:#075b35}
+footer{margin-top:25px}
+</style>
+</head>
+<body>
+<header>
+<h1>GREEN CIRCULAR LAB (GBL)</h1>
+<p>Innovating Today for a Greener and Better Tomorrow</p>
+</header>
+<nav>
+<a href="index.html">Home</a>
+<a href="about.html">About Us</a>
+<a href="projects.html">Projects</a>
+<a href="governance.html">Governance</a>
+<a href="finance.html">Financial Reports</a>
+<a href="policies.html">Policies</a>
+<a href="donate.html">Donate</a>
+<a href="contact.html">Contact</a>
+</nav>
+<section class="hero">
+<h2>Help Build a Greener, Smarter Future</h2>
+<p>Support digital skills, environmental conservation and youth entrepreneurship in Kyangwali and surrounding host communities.</p>
+<a class="button" href="mailto:tuhaiseatugonza4@gmail.com?subject=GBL%20Donation%20Enquiry">Discuss a Donation</a>
+</section>
+<main class="container">
+<section class="section">
+<h2>Why Support GBL?</h2>
+<p>Green Circular Lab is a developing community initiative focused on environmental action, technology and entrepreneurship. We are building our organisational systems and seeking responsible supporters who share our vision.</p>
+</section>
+<section class="section">
+<h2>What Your Support Can Help Us Do</h2>
+<div class="grid">
+<div class="tile"><h3>Digital Skills and ICT</h3><p>Work towards providing computers, digital literacy training and internet access.</p></div>
+<div class="tile"><h3>Environmental Action</h3><p>Support conservation, tree-growing, recycling education and responsible waste management.</p></div>
+<div class="tile"><h3>Youth Entrepreneurship</h3><p>Support business skills, innovation, mentorship and youth-led ideas.</p></div>
+<div class="tile"><h3>Community Development</h3><p>Promote inclusive opportunities for refugees, women, young people and host communities.</p></div>
+</div>
+</section>
+<section class="section">
+<h2>Ways to Support</h2>
+<div class="grid">
+<div class="tile"><h3>Financial Contributions</h3><p>Contact us to discuss a contribution towards an agreed programme or need.</p></div>
+<div class="tile"><h3>Equipment Donations</h3><p>Computers, laptops, printers, networking equipment, solar solutions and learning materials.</p></div>
+<div class="tile"><h3>Skills and Volunteering</h3><p>Offer professional expertise, mentorship, training or volunteer support.</p></div>
+<div class="tile"><h3>Institutional Collaboration</h3><p>Explore technical assistance and possible programme collaboration.</p></div>
+</div>
+</section>
+<section class="section">
+<h2>Transparency and Accountability</h2>
+<p>GBL intends to record contributions, maintain financial and asset records, use resources for agreed purposes and provide reports where applicable.</p>
+<p>Visit our <a href="finance.html">Financial Reports page</a>.</p>
+</section>
+<section class="section">
+<h2>How to Make a Donation Enquiry</h2>
+<ol>
+<li>Contact GBL through the official email or telephone number.</li>
+<li>Explain the type of support you wish to provide.</li>
+<li>Request verified recipient and payment details.</li>
+<li>Wait for confirmation before transferring any funds.</li>
+</ol>
+<div class="notice"><strong>Important:</strong> This page does not currently process online payments. No bank account or mobile-money payment number is advertised here. Contact GBL first to verify the authorised donation method. Do not send money to personal or unverified accounts.</div>
+</section>
+<section class="section">
+<h2>Contact GBL</h2>
+<p><strong>Email:</strong> <a href="mailto:tuhaiseatugonza4@gmail.com">tuhaiseatugonza4@gmail.com</a></p>
+<p><strong>WhatsApp:</strong> <a href="https://wa.me/256764915894">+256 764 915 894</a></p>
+<p><strong>Location focus:</strong> Kyangwali Refugee Settlement and surrounding host communities, Kikuube District, Uganda.</p>
+</section>
+<section class="section">
+<h2>Our Current Status</h2>
+<p>GBL's CBO registration process is in progress. We are developing our programmes, organisational systems and potential partnerships. No partnership or funding is represented as already secured.</p>
+</section>
+</main>
+<footer>
+<strong>GREEN CIRCULAR LAB (GBL)</strong>
+<p>Innovating Today for a Greener and Better Tomorrow</p>
+<p>Uganda | tuhaiseatugonza4@gmail.com</p>
+<p>© 2026 Green Circular Lab. All Rights Reserved.</p>
+</footer>
+</body>
+</html>
