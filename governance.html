@@ -1,4 +1,3 @@
-</section>
 
 <!DOCTYPE html>
 <html lang="en">
@@ -9,32 +8,42 @@
 <meta name="description" content="Meet the leadership and governance team of Green Circular Lab Uganda.">
 
 <style>
-* {
-    box-sizing: border-box;
+:root {
+    --gold: #D4AF37;
+    --gold-dark: #A87912;
+    --gold-light: #FFF7DF;
+    --green: #17472B;
+    --deep-green: #10351F;
+    --cream: #FCFAF2;
 }
+
+* { box-sizing: border-box; }
 
 body {
     margin: 0;
     font-family: Arial, sans-serif;
     color: #26352c;
     line-height: 1.7;
-    background: #f5f8f5;
+    background: var(--cream);
 }
 
 header {
-    background: #124d2b;
+    background: linear-gradient(120deg, var(--deep-green), #8B6818);
     color: white;
-    padding: 25px 7%;
     text-align: center;
+    padding: 28px 15px;
+    border-bottom: 4px solid var(--gold);
 }
 
 header h1 { margin: 0; }
-header p { margin-bottom: 0; }
 
 nav {
-    background: #0c3920;
+    background: #49370E;
     padding: 15px;
     text-align: center;
+    position: sticky;
+    top: 0;
+    z-index: 100;
 }
 
 nav a {
@@ -47,24 +56,22 @@ nav a {
 }
 
 nav a:hover {
-    color: #ffdf00;
+    color: #F5D76E;
     transform: translateY(-3px);
 }
 
 .hero {
     background:
-    linear-gradient(#002b18bb,#002b18bb),
+    linear-gradient(#392A08bb,#392A08bb),
     url("https://images.unsplash.com/photo-1521737711867-e3b97375f902?auto=format&fit=crop&w=1600&q=80")
     center/cover;
     color: white;
     text-align: center;
     padding: 90px 20px;
+    border-bottom: 4px solid var(--gold);
 }
 
-.hero h2 {
-    font-size: 40px;
-    margin-bottom: 10px;
-}
+.hero h2 { font-size: 40px; margin-bottom: 10px; }
 
 .container {
     max-width: 1200px;
@@ -74,16 +81,17 @@ nav a:hover {
 
 .section-title {
     text-align: center;
-    color: #176b38;
+    color: var(--gold-dark);
     margin: 45px 0 25px;
     font-size: 30px;
 }
 
-.intro {
+.intro, .structure, .card {
     background: white;
+    border: 1px solid #E5D39A;
+    border-radius: 13px;
     padding: 25px;
-    border-radius: 12px;
-    box-shadow: 0 3px 12px #0001;
+    box-shadow: 0 4px 15px #00000010;
 }
 
 .leaders {
@@ -94,6 +102,8 @@ nav a:hover {
 
 .leader-card {
     background: white;
+    border: 1px solid #E5D39A;
+    border-bottom: 4px solid var(--gold);
     border-radius: 13px;
     overflow: hidden;
     box-shadow: 0 4px 15px #00000012;
@@ -103,7 +113,7 @@ nav a:hover {
 
 .leader-card:hover {
     transform: translateY(-7px);
-    box-shadow: 0 9px 24px #00000020;
+    box-shadow: 0 10px 25px #D4AF3740;
 }
 
 .leader-card img {
@@ -114,12 +124,12 @@ nav a:hover {
 }
 
 .leader-card h3 {
-    color: #145b30;
+    color: var(--gold-dark);
     margin: 15px 10px 5px;
 }
 
 .leader-card .position {
-    color: #b17a00;
+    color: var(--gold-dark);
     font-weight: bold;
     margin: 5px 10px;
 }
@@ -143,8 +153,9 @@ nav a:hover {
 
 .leader-tag {
     display: inline-block;
-    background: #e6f3e9;
-    color: #176b38;
+    background: var(--gold-light);
+    color: #75520B;
+    border: 1px solid var(--gold);
     border-radius: 20px;
     padding: 5px 12px;
     font-size: 12px;
@@ -159,48 +170,59 @@ nav a:hover {
 }
 
 .card {
-    background: white;
-    padding: 23px;
-    border-radius: 12px;
-    box-shadow: 0 3px 12px #0001;
+    border-bottom: 4px solid var(--gold);
+    transition: transform .3s;
 }
 
-.card h3 {
-    color: #176b38;
-    margin-top: 0;
-}
+.card:hover { transform: translateY(-5px); }
 
-.structure {
-    background: white;
-    border-radius: 12px;
-    padding: 25px;
-    box-shadow: 0 3px 12px #0001;
-}
+.card h3 { color: var(--gold-dark); margin-top: 0; }
 
 .structure-item {
     padding: 15px;
-    border-left: 5px solid #238344;
-    background: #f0f7f0;
+    border-left: 5px solid var(--gold);
+    background: var(--gold-light);
     margin: 14px 0;
     border-radius: 5px;
 }
 
 .notice {
-    background: #fff6d9;
-    border-left: 5px solid #d3a400;
+    background: var(--gold-light);
+    border-left: 5px solid var(--gold);
     padding: 18px;
     margin: 30px 0;
     border-radius: 6px;
 }
 
+.beneficiary-link {
+    display: block;
+    max-width: 500px;
+    margin: 35px auto;
+    padding: 20px;
+    text-align: center;
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+    border-radius: 12px;
+    background: linear-gradient(120deg,#17472B,#8B6818);
+    border: 2px solid var(--gold);
+    transition: .3s;
+}
+
+.beneficiary-link:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 20px #D4AF3740;
+}
+
 footer {
-    background: #103c24;
+    background: linear-gradient(120deg,#173F28,#49370E);
     color: white;
     text-align: center;
     padding: 30px 15px;
+    border-top: 4px solid var(--gold);
 }
 
-footer a { color: #ffdf00; }
+footer a { color: #F5D76E; }
 
 .reveal {
     opacity: 0;
@@ -236,13 +258,14 @@ footer a { color: #ffdf00; }
 
 <header>
     <h1>GREEN CIRCULAR LAB (GBL)</h1>
-    <p>Innovating Today for a Greener and Better Tomorrow</p>
+    <p>Building a Greener, Smarter and More Inclusive Future</p>
 </header>
 
 <nav>
     <a href="index.html">Home</a>
     <a href="about.html">About Us</a>
     <a href="projects.html">Projects</a>
+    <a href="beneficiaries.html">Beneficiaries</a>
     <a href="finance.html">Finance</a>
     <a href="governance.html">Governance</a>
     <a href="policies.html">Policies</a>
@@ -265,11 +288,10 @@ footer a { color: #ffdf00; }
     decisions, resources and programmes serve our mission and
     the communities we seek to support.
     </p>
-
     <p>
     Our leadership team supports organisational development,
-    strategic direction, responsible management and the
-    promotion of inclusive community participation.
+    strategic direction, responsible management and inclusive
+    community participation.
     </p>
 </section>
 
@@ -277,21 +299,14 @@ footer a { color: #ffdf00; }
 
 <section class="leaders">
 
-    <!-- FOUNDER AND CEO -->
     <article class="leader-card founder-card reveal">
-
-        <!-- Corrected founder image filename -->
-        <img src="71524e65-faf4-4ef9-8142-33589bf67452.png"
-             alt="Atugonza Tuhaise, Founder and CEO of Green Circular Lab">
+        <img
+        src="71524e65-faf4-4ef9-8142-33589bf67452.png"
+        alt="Atugonza Tuhaise, Founder and CEO of Green Circular Lab">
 
         <span class="leader-tag">Founder and CEO</span>
-
         <h3>Atugonza Tuhaise</h3>
-
-        <p class="position">
-            Founder, Chief Executive Officer and Chairperson
-        </p>
-
+        <p class="position">Founder, Chief Executive Officer and Chairperson</p>
         <p>
         Provides the founding vision and strategic leadership
         of Green Circular Lab. Supports organisational
@@ -301,10 +316,9 @@ footer a { color: #ffdf00; }
         </p>
     </article>
 
-    <!-- VICE CHAIRPERSON -->
     <article class="leader-card reveal">
-        <div style="height:170px;background:#e8f1e9;display:flex;align-items:center;justify-content:center;">
-            <span style="font-size:55px;color:#176b38;">👤</span>
+        <div style="height:170px;background:#FFF7DF;display:flex;align-items:center;justify-content:center;">
+            <span style="font-size:55px;color:#A87912;">👤</span>
         </div>
         <h3>Ayesiga Katabazi</h3>
         <p class="position">Vice Chairperson</p>
@@ -315,10 +329,9 @@ footer a { color: #ffdf00; }
         </p>
     </article>
 
-    <!-- SECRETARY -->
     <article class="leader-card reveal">
-        <div style="height:170px;background:#e8f1e9;display:flex;align-items:center;justify-content:center;">
-            <span style="font-size:55px;color:#176b38;">👤</span>
+        <div style="height:170px;background:#FFF7DF;display:flex;align-items:center;justify-content:center;">
+            <span style="font-size:55px;color:#A87912;">👤</span>
         </div>
         <h3>Kusiima Mugisa</h3>
         <p class="position">Secretary</p>
@@ -329,10 +342,9 @@ footer a { color: #ffdf00; }
         </p>
     </article>
 
-    <!-- TREASURER -->
     <article class="leader-card reveal">
-        <div style="height:170px;background:#e8f1e9;display:flex;align-items:center;justify-content:center;">
-            <span style="font-size:55px;color:#176b38;">👤</span>
+        <div style="height:170px;background:#FFF7DF;display:flex;align-items:center;justify-content:center;">
+            <span style="font-size:55px;color:#A87912;">👤</span>
         </div>
         <h3>Kunihira Rosset</h3>
         <p class="position">Treasurer</p>
@@ -343,44 +355,38 @@ footer a { color: #ffdf00; }
         </p>
     </article>
 
-    <!-- FOUNDING MEMBERS -->
     <article class="leader-card reveal">
-        <div style="height:170px;background:#e8f1e9;display:flex;align-items:center;justify-content:center;">
-            <span style="font-size:55px;color:#176b38;">👤</span>
+        <div style="height:170px;background:#FFF7DF;display:flex;align-items:center;justify-content:center;">
+            <span style="font-size:55px;color:#A87912;">👤</span>
         </div>
         <h3>Akandwanaho Fredrick</h3>
         <p class="position">Founding Member</p>
-        <p>
-        Supports the founding vision and the development
-        of Green Circular Lab.
-        </p>
+        <p>Supports the founding vision and development of Green Circular Lab.</p>
     </article>
 
     <article class="leader-card reveal">
-        <div style="height:170px;background:#e8f1e9;display:flex;align-items:center;justify-content:center;">
-            <span style="font-size:55px;color:#176b38;">👤</span>
+        <div style="height:170px;background:#FFF7DF;display:flex;align-items:center;justify-content:center;">
+            <span style="font-size:55px;color:#A87912;">👤</span>
         </div>
         <h3>Nisima Esther</h3>
         <p class="position">Founding Member</p>
-        <p>
-        Contributes to the founding team and supports
-        the initiative's community-centred mission.
-        </p>
+        <p>Contributes to the founding team and supports the initiative's community-centred mission.</p>
     </article>
 
     <article class="leader-card reveal">
-        <div style="height:170px;background:#e8f1e9;display:flex;align-items:center;justify-content:center;">
-            <span style="font-size:55px;color:#176b38;">👤</span>
+        <div style="height:170px;background:#FFF7DF;display:flex;align-items:center;justify-content:center;">
+            <span style="font-size:55px;color:#A87912;">👤</span>
         </div>
         <h3>Smith Izaac</h3>
         <p class="position">Founding Member</p>
-        <p>
-        Supports the founding vision and organisational
-        development of Green Circular Lab.
-        </p>
+        <p>Supports the founding vision and organisational development of Green Circular Lab.</p>
     </article>
 
 </section>
+
+<a class="beneficiary-link" href="beneficiaries.html">
+    VIEW GBL BENEFICIARIES →
+</a>
 
 <h2 class="section-title">Our Governance Structure</h2>
 
@@ -388,42 +394,27 @@ footer a { color: #ffdf00; }
 
     <div class="structure-item">
         <strong>1. Chairperson and Governing Leadership</strong>
-        <p>
-        Provides leadership direction, governance oversight
-        and support for organisational accountability.
-        </p>
+        <p>Provides leadership direction, governance oversight and support for organisational accountability.</p>
     </div>
 
     <div class="structure-item">
         <strong>2. Executive Leadership</strong>
-        <p>
-        Coordinates organisational strategy, development,
-        representation and implementation of approved plans.
-        </p>
+        <p>Coordinates organisational strategy, development, representation and implementation of approved plans.</p>
     </div>
 
     <div class="structure-item">
         <strong>3. Programme and Project Teams</strong>
-        <p>
-        Support environmental conservation, climate action,
-        ICT, innovation and entrepreneurship activities.
-        </p>
+        <p>Support environmental conservation, climate action, ICT, innovation and entrepreneurship activities.</p>
     </div>
 
     <div class="structure-item">
         <strong>4. Finance and Administration</strong>
-        <p>
-        Supports financial records, budgeting,
-        documentation and administrative operations.
-        </p>
+        <p>Supports financial records, budgeting, documentation and administrative operations.</p>
     </div>
 
     <div class="structure-item">
         <strong>5. Community Volunteers and Collaborators</strong>
-        <p>
-        Support community engagement, awareness and
-        programme activities when agreed.
-        </p>
+        <p>Support community engagement, awareness and programme activities when agreed.</p>
     </div>
 
 </section>
@@ -434,41 +425,28 @@ footer a { color: #ffdf00; }
 
     <div class="card reveal">
         <h3>Transparency</h3>
-        <p>
-        Promoting openness in decision-making,
-        reporting and organisational operations.
-        </p>
+        <p>Promoting openness in decision-making, reporting and organisational operations.</p>
     </div>
 
     <div class="card reveal">
         <h3>Accountability</h3>
-        <p>
-        Taking responsibility for decisions,
-        resources and programme outcomes.
-        </p>
+        <p>Taking responsibility for decisions, resources and programme outcomes.</p>
     </div>
 
     <div class="card reveal">
         <h3>Integrity</h3>
-        <p>
-        Upholding honesty, ethical conduct
-        and responsible leadership.
-        </p>
+        <p>Upholding honesty, ethical conduct and responsible leadership.</p>
     </div>
 
     <div class="card reveal">
         <h3>Inclusiveness</h3>
-        <p>
-        Encouraging meaningful participation
-        and equal opportunities.
-        </p>
+        <p>Encouraging meaningful participation and equal opportunities.</p>
     </div>
 
 </section>
 
 <section class="reveal">
     <h2 class="section-title">Our Commitment</h2>
-
     <p>
     GBL aims to strengthen its governance systems,
     maintain accurate organisational records, promote
@@ -495,6 +473,7 @@ footer a { color: #ffdf00; }
     <p>WhatsApp: +256 764 915 894</p>
     <p>
         <a href="index.html">Home</a> |
+        <a href="beneficiaries.html">Beneficiaries</a> |
         <a href="contact.html">Contact Us</a>
     </p>
     <p>&copy; 2026 Green Circular Lab. All Rights Reserved.</p>
@@ -502,7 +481,6 @@ footer a { color: #ffdf00; }
 
 <script>
 document.addEventListener("DOMContentLoaded", function() {
-
     const items = document.querySelectorAll(".reveal");
 
     if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) {
@@ -524,7 +502,8 @@ document.addEventListener("DOMContentLoaded", function() {
     } else {
         items.forEach(item => item.classList.add("visible"));
     }
-
 });
 </script>
 
+</body>
+</html>
