@@ -1,22 +1,157 @@
 
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>GBL Learning Programmes | Green Circular Lab</title>
+
 <style>
-.learning-video-grid {
-  display: grid;
-  grid-template-columns: repeat(auto-fit,minmax(260px,1fr));
-  gap: 22px;
+:root {
+  --green: #07532f;
+  --dark: #052b1b;
+  --gold: #e0b332;
+  --light: #f4f8f3;
+  --white: #ffffff;
 }
-.learning-video-card {
-  position: relative;
-  min-height: 320px;
-  overflow: hidden;
-  border-radius: 16px;
-  display: flex;
-  align-items: end;
-  background: #083c25;
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background: var(--light);
+  color: #203329;
+  line-height: 1.6;
+}
+
+header {
+  background: var(--dark);
   color: white;
-  isolation: isolate;
+  padding: 18px 7%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 15px;
 }
-.learning-video-card video {
+
+.brand {
+  font-size: 23px;
+  font-weight: bold;
+  color: white;
+}
+
+.brand span {
+  color: var(--gold);
+}
+
+nav {
+  display: flex;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+
+nav a {
+  color: white;
+  text-decoration: none;
+  font-size: 14px;
+}
+
+nav a:hover {
+  color: var(--gold);
+}
+
+.hero {
+  min-height: 370px;
+  background:
+    linear-gradient(90deg, rgba(2,35,21,.95), rgba(2,35,21,.55)),
+    url("https://images.unsplash.com/photo-1516321318423-f06f85e504b3?auto=format&fit=crop&w=1600&q=80");
+  background-size: cover;
+  background-position: center;
+  display: flex;
+  align-items: center;
+  padding: 65px 8%;
+  color: white;
+}
+
+.hero-content {
+  max-width: 720px;
+}
+
+.hero h1 {
+  font-size: clamp(34px, 5vw, 54px);
+  line-height: 1.15;
+  margin-bottom: 18px;
+}
+
+.hero h1 span {
+  color: var(--gold);
+}
+
+.hero p {
+  font-size: 17px;
+  margin-bottom: 25px;
+  max-width: 620px;
+}
+
+.button {
+  display: inline-block;
+  padding: 12px 22px;
+  background: var(--gold);
+  color: var(--dark);
+  text-decoration: none;
+  border-radius: 6px;
+  font-weight: bold;
+  transition: .2s;
+}
+
+.button:hover {
+  background: white;
+  transform: translateY(-2px);
+}
+
+.intro {
+  text-align: center;
+  padding: 65px 7% 35px;
+}
+
+.intro h2 {
+  color: var(--green);
+  font-size: 32px;
+  margin-bottom: 12px;
+}
+
+.intro p {
+  max-width: 750px;
+  margin: auto;
+  color: #58675e;
+}
+
+.programmes {
+  padding: 25px 7% 75px;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(270px, 1fr));
+  gap: 25px;
+}
+
+.programme-card {
+  position: relative;
+  min-height: 390px;
+  overflow: hidden;
+  border-radius: 15px;
+  background: linear-gradient(145deg, #07532f, #031d13);
+  color: white;
+  display: flex;
+  align-items: flex-end;
+  isolation: isolate;
+  box-shadow: 0 8px 25px rgba(0,0,0,.13);
+}
+
+.programme-card video {
   position: absolute;
   inset: 0;
   width: 100%;
@@ -24,79 +159,223 @@
   object-fit: cover;
   z-index: -2;
 }
-.learning-video-card::after {
+
+.programme-card::after {
   content: "";
   position: absolute;
   inset: 0;
   background: linear-gradient(
-    transparent,
-    rgba(0,25,12,.92)
+    to bottom,
+    rgba(0,0,0,.08) 5%,
+    rgba(0,20,12,.35) 35%,
+    rgba(0,20,12,.96) 100%
   );
   z-index: -1;
 }
-.learning-video-content {
-  padding: 25px;
+
+.card-content {
+  position: relative;
+  z-index: 1;
+  padding: 27px;
+  width: 100%;
 }
-.learning-video-content h3 {
-  color: white;
+
+.programme-label {
+  display: inline-block;
+  background: var(--gold);
+  color: var(--dark);
+  padding: 5px 11px;
+  border-radius: 30px;
+  font-size: 12px;
+  font-weight: bold;
+  margin-bottom: 13px;
+}
+
+.card-content h3 {
   font-size: 23px;
+  line-height: 1.25;
+  margin-bottom: 12px;
+  color: white;
 }
-.learning-video-content p {
-  color: #f0f5f0;
+
+.card-content p {
+  color: #edf4ef;
+  font-size: 14px;
+  margin-bottom: 22px;
 }
-.learning-video-content .button {
-  background: #d9a928;
-  color: #083c25;
+
+.card-content .button {
+  font-size: 13px;
 }
-@media(max-width:600px) {
-  .learning-video-card {min-height:280px;}
+
+.info {
+  background: white;
+  padding: 55px 8%;
+  text-align: center;
+}
+
+.info h2 {
+  color: var(--green);
+  margin-bottom: 12px;
+}
+
+.info p {
+  max-width: 750px;
+  margin: auto;
+  color: #58675e;
+}
+
+footer {
+  background: var(--dark);
+  color: white;
+  text-align: center;
+  padding: 30px 7%;
+  font-size: 13px;
+}
+
+footer span {
+  color: var(--gold);
+}
+
+@media(max-width: 650px) {
+  header {
+    justify-content: center;
+    text-align: center;
+  }
+
+  nav {
+    justify-content: center;
+  }
+
+  .hero {
+    padding: 55px 7%;
+  }
+
+  .programme-card {
+    min-height: 340px;
+  }
 }
 </style>
+</head>
 
-<div class="section-heading">
+<body>
+
+<header>
+  <div class="brand">GREEN <span>CIRCULAR LAB</span></div>
+
+  <nav>
+    <a href="index.html">Home</a>
+    <a href="about.html">About Us</a>
+    <a href="all-programmes.html">Programmes</a>
+    <a href="learning-programmes.html">Learning</a>
+    <a href="contact.html">Contact</a>
+  </nav>
+</header>
+
+<section class="hero">
+  <div class="hero-content">
+    <h1>Learn. Innovate. <span>Transform.</span></h1>
+    <p>
+      Welcome to the Green Circular Lab Learning Centre.
+      Build digital skills, develop business ideas and become
+      part of a greener, more sustainable future.
+    </p>
+    <a href="#learning" class="button">Explore Our Courses</a>
+  </div>
+</section>
+
+<section class="intro" id="learning">
   <h2>GBL Learning Programmes</h2>
-  <p>Learn, innovate and create a better future.</p>
-</div>
+  <p>
+    Our learning programmes empower young people and communities
+    in Kyangwali and surrounding host communities with practical
+    knowledge, creativity and skills for the future.
+  </p>
+</section>
 
-<div class="learning-video-grid">
+<section class="programmes">
 
-  <div class="learning-video-card">
-    <video autoplay muted loop playsinline>
+  <!-- DIGITAL INNOVATION -->
+  <article class="programme-card">
+    <video autoplay muted loop playsinline preload="metadata">
       <source src="videos/digital-learning.mp4" type="video/mp4">
     </video>
-    <div class="learning-video-content">
-      <h3>💻 Digital Innovation and ICT</h3>
-      <p>Explore computer skills, coding, digital literacy and technology.</p>
-      <a class="button"
-      href="https://classroom.google.com/c/OTAyNjUyNzYzNjcx?cjc=sdrbdnkh">
-      Join ICT Classroom</a>
-    </div>
-  </div>
 
-  <div class="learning-video-card">
-    <video autoplay muted loop playsinline>
+    <div class="card-content">
+      <span class="programme-label">DIGITAL SKILLS</span>
+      <h3>Digital Innovation and ICT</h3>
+      <p>
+        Explore computer literacy, internet skills, coding,
+        digital tools and technology for problem-solving.
+      </p>
+      <a class="button"
+         href="https://classroom.google.com/c/OTAyNjUyNzYzNjcx?cjc=sdrbdnkh"
+         target="_blank" rel="noopener">
+        Join ICT Classroom →
+      </a>
+    </div>
+  </article>
+
+  <!-- ENTREPRENEURSHIP -->
+  <article class="programme-card">
+    <video autoplay muted loop playsinline preload="metadata">
       <source src="videos/entrepreneurship.mp4" type="video/mp4">
     </video>
-    <div class="learning-video-content">
-      <h3>🚀 Entrepreneurship and Business Innovation</h3>
-      <p>Develop business ideas, innovation and entrepreneurship skills.</p>
-      <a class="button"
-      href="https://classroom.google.com/c/OTAyNjUxMTc2NTk0?cjc=lnzchyit">
-      Join Entrepreneurship Classroom</a>
-    </div>
-  </div>
 
-  <div class="learning-video-card">
-    <video autoplay muted loop playsinline>
+    <div class="card-content">
+      <span class="programme-label">BUSINESS & INNOVATION</span>
+      <h3>Entrepreneurship and Business Innovation</h3>
+      <p>
+        Learn how to identify opportunities, develop business
+        ideas, solve community problems and build enterprises.
+      </p>
+      <a class="button"
+         href="https://classroom.google.com/c/OTAyNjUxMTc2NTk0?cjc=lnzchyit"
+         target="_blank" rel="noopener">
+        Join Entrepreneurship Classroom →
+      </a>
+    </div>
+  </article>
+
+  <!-- ENVIRONMENT -->
+  <article class="programme-card">
+    <video autoplay muted loop playsinline preload="metadata">
       <source src="videos/environment.mp4" type="video/mp4">
     </video>
-    <div class="learning-video-content">
-      <h3>🌱 Environmental Conservation</h3>
-      <p>Discover climate action, recycling, tree planting and sustainability.</p>
-      <a class="button"
-      href="https://classroom.google.com/c/OTAyNjUzMDczMzQ4?cjc=os4l5dcj">
-      Join Climate Classroom</a>
-    </div>
-  </div>
 
-</div>
+    <div class="card-content">
+      <span class="programme-label">CLIMATE ACTION</span>
+      <h3>Environmental Conservation</h3>
+      <p>
+        Discover climate change, recycling, tree planting,
+        environmental protection and sustainable living.
+      </p>
+      <a class="button"
+         href="https://classroom.google.com/c/OTAyNjUzMDczMzQ4?cjc=os4l5dcj"
+         target="_blank" rel="noopener">
+        Join Environmental Classroom →
+      </a>
+    </div>
+  </article>
+
+</section>
+
+<section class="info">
+  <h2>Building Skills for a Better Future</h2>
+  <p>
+    Green Circular Lab is committed to supporting young people
+    and communities through technology, environmental action
+    and entrepreneurship.
+    Learn new skills, share ideas and create positive change.
+  </p>
+</section>
+
+<footer>
+  <p><strong>GREEN CIRCULAR LAB (GBL)</strong></p>
+  <p>Building a Greener, Smarter and More Inclusive Future.</p>
+  <p>Email: tuhaiseatugonza4@gmail.com</p>
+  <p>© 2026 <span>Green Circular Lab</span>. All rights reserved.</p>
+</footer>
+
+</body>
+</html>
