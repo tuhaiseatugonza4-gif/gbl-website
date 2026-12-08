@@ -5,8 +5,12 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>About Us | Green Circular Lab</title>
+
 <style>
-* { box-sizing: border-box; }
+* {
+  box-sizing: border-box;
+}
+
 body {
   margin: 0;
   font-family: Arial, sans-serif;
@@ -14,40 +18,160 @@ body {
   color: #26352b;
   background: #f5f8f4;
 }
+
 header {
   background: #075b35;
   color: white;
   padding: 25px 8%;
   text-align: center;
 }
-header h1 { margin: 0; }
-header p { margin: 5px 0; }
+
+header h1 {
+  margin: 0;
+}
+
 nav {
   background: #064629;
   padding: 14px;
   text-align: center;
 }
+
 nav a {
   color: white;
   text-decoration: none;
   margin: 0 10px;
   font-weight: bold;
 }
-nav a:hover { color: #d7f5a3; }
+
+nav a:hover {
+  color: #d7f5a3;
+}
+
 .hero {
-  background: linear-gradient(#0007,#0007),
+  background: linear-gradient(#0008,#0008),
   url('https://images.unsplash.com/photo-1441974231531-c6227db76b6e?w=1600')
   center/cover;
   color: white;
   padding: 90px 8%;
   text-align: center;
 }
-.hero h2 { font-size: 40px; margin: 0; }
+
+.hero h2 {
+  font-size: 40px;
+  margin: 0;
+}
+
+/* SLIDING IMAGE CAROUSEL */
+.slideshow {
+  max-width: 1100px;
+  margin: 35px auto;
+  padding: 0 20px;
+}
+
+.slider {
+  position: relative;
+  height: 430px;
+  overflow: hidden;
+  border-radius: 12px;
+  background: #064629;
+  box-shadow: 0 4px 15px #0002;
+}
+
+.slide {
+  display: none;
+  position: relative;
+  width: 100%;
+  height: 100%;
+}
+
+.slide.active {
+  display: block;
+  animation: fade 1s;
+}
+
+.slide img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.slide-caption {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  width: 100%;
+  padding: 35px 20px;
+  color: white;
+  background: linear-gradient(transparent, #000c);
+}
+
+.slide-caption h2 {
+  color: white;
+  margin: 0;
+  font-size: 28px;
+}
+
+.slide-caption p {
+  margin-bottom: 0;
+}
+
+@keyframes fade {
+  from { opacity: 0.4; }
+  to { opacity: 1; }
+}
+
+.slider-btn {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  border: none;
+  background: #0009;
+  color: white;
+  font-size: 28px;
+  padding: 10px 17px;
+  cursor: pointer;
+  border-radius: 5px;
+  z-index: 5;
+}
+
+.slider-btn:hover {
+  background: #075b35;
+}
+
+.previous {
+  left: 15px;
+}
+
+.next {
+  right: 15px;
+}
+
+.dots {
+  text-align: center;
+  padding: 15px;
+}
+
+.dot {
+  display: inline-block;
+  width: 12px;
+  height: 12px;
+  margin: 0 5px;
+  background: #b8cbbd;
+  border-radius: 50%;
+  cursor: pointer;
+  border: none;
+}
+
+.dot.active {
+  background: #08733d;
+}
+
 .container {
   max-width: 1100px;
   margin: auto;
   padding: 35px 20px;
 }
+
 section {
   background: white;
   padding: 25px;
@@ -55,32 +179,68 @@ section {
   border-radius: 10px;
   box-shadow: 0 2px 10px #0000000d;
 }
-h2 { color: #08733d; }
-h3 { color: #216b3e; }
+
+h2 {
+  color: #08733d;
+}
+
+h3 {
+  color: #216b3e;
+}
+
 .cards {
   display: grid;
   grid-template-columns: repeat(auto-fit,minmax(220px,1fr));
   gap: 18px;
 }
+
 .card {
   background: #edf5ec;
   padding: 20px;
   border-left: 5px solid #168348;
   border-radius: 7px;
 }
+
+.report {
+  background: #edf5ec;
+  border-left: 5px solid #08733d;
+  padding: 22px;
+  border-radius: 8px;
+  margin-top: 15px;
+}
+
 footer {
   background: #064629;
   color: white;
   text-align: center;
   padding: 25px;
 }
-footer a { color: #d7f5a3; }
+
+footer a {
+  color: #d7f5a3;
+}
+
 @media(max-width:600px) {
-  nav a { display: inline-block; margin: 5px; }
-  .hero h2 { font-size: 29px; }
+  nav a {
+    display: inline-block;
+    margin: 5px;
+  }
+
+  .hero h2 {
+    font-size: 29px;
+  }
+
+  .slider {
+    height: 300px;
+  }
+
+  .slide-caption h2 {
+    font-size: 21px;
+  }
 }
 </style>
 </head>
+
 <body>
 
 <header>
@@ -101,6 +261,68 @@ footer a { color: #d7f5a3; }
 <div class="hero">
   <h2>About Green Circular Lab</h2>
   <p>Building a greener, smarter and more inclusive future.</p>
+</div>
+
+<!-- AUTOMATIC SLIDING IMAGES -->
+<div class="slideshow">
+  <div class="slider" id="gblSlider">
+
+    <div class="slide active">
+      <img
+        src="https://images.unsplash.com/photo-1441974231531-c6227db76b6e?w=1400"
+        alt="Green forest and environmental conservation">
+      <div class="slide-caption">
+        <h2>Environment and Climate Action</h2>
+        <p>Promoting environmental awareness and a greener future.</p>
+      </div>
+    </div>
+
+    <div class="slide">
+      <img
+        src="https://images.unsplash.com/photo-1516321318423-f06f85e504b3?w=1400"
+        alt="Young people learning digital technology">
+      <div class="slide-caption">
+        <h2>ICT and Digital Innovation</h2>
+        <p>Expanding access to digital knowledge and opportunities.</p>
+      </div>
+    </div>
+
+    <div class="slide">
+      <img
+        src="https://images.unsplash.com/photo-1532996122724-e3c354a0b15b?w=1400"
+        alt="Waste sorting and recycling">
+      <div class="slide-caption">
+        <h2>Waste Management and Recycling</h2>
+        <p>Encouraging responsible waste management and circular solutions.</p>
+      </div>
+    </div>
+
+    <div class="slide">
+      <img
+        src="https://images.unsplash.com/photo-1529156069898-49953e39b3ac?w=1400"
+        alt="Young people working together">
+      <div class="slide-caption">
+        <h2>Youth and Community Empowerment</h2>
+        <p>Supporting innovation, participation and inclusive development.</p>
+      </div>
+    </div>
+
+    <button class="slider-btn previous"
+      onclick="changeSlide(-1)"
+      aria-label="Previous slide">&#10094;</button>
+
+    <button class="slider-btn next"
+      onclick="changeSlide(1)"
+      aria-label="Next slide">&#10095;</button>
+
+  </div>
+
+  <div class="dots" id="sliderDots">
+    <button class="dot active" onclick="showSlide(0)" aria-label="Slide 1"></button>
+    <button class="dot" onclick="showSlide(1)" aria-label="Slide 2"></button>
+    <button class="dot" onclick="showSlide(2)" aria-label="Slide 3"></button>
+    <button class="dot" onclick="showSlide(3)" aria-label="Slide 4"></button>
+  </div>
 </div>
 
 <main class="container">
@@ -157,52 +379,64 @@ footer a { color: #d7f5a3; }
 <section>
   <h2>5. Our Core Values</h2>
   <div class="cards">
+
     <div class="card">
       <h3>Integrity</h3>
       <p>Acting honestly and responsibly in everything we do.</p>
     </div>
+
     <div class="card">
       <h3>Transparency</h3>
       <p>Promoting openness and accountability in our work.</p>
     </div>
+
     <div class="card">
       <h3>Innovation</h3>
       <p>Encouraging creative solutions to community challenges.</p>
     </div>
+
     <div class="card">
       <h3>Sustainability</h3>
       <p>Protecting resources for present and future generations.</p>
     </div>
+
     <div class="card">
       <h3>Inclusion</h3>
       <p>Encouraging equal participation and opportunity.</p>
     </div>
+
     <div class="card">
       <h3>Collaboration</h3>
       <p>Working together with communities and development partners.</p>
     </div>
+
   </div>
 </section>
 
 <section>
   <h2>6. Our Areas of Focus</h2>
   <div class="cards">
+
     <div class="card">
       <h3>Environment and Climate Action</h3>
       <p>Environmental awareness, conservation, recycling and circular economy practices.</p>
     </div>
+
     <div class="card">
       <h3>ICT and Digital Innovation</h3>
       <p>Digital literacy, technology education and practical innovation.</p>
     </div>
+
     <div class="card">
       <h3>Youth Entrepreneurship</h3>
       <p>Business skills, creativity and enterprise development.</p>
     </div>
+
     <div class="card">
       <h3>Community Empowerment</h3>
       <p>Inclusive education, participation and sustainable livelihoods.</p>
     </div>
+
   </div>
 </section>
 
@@ -221,13 +455,91 @@ footer a { color: #d7f5a3; }
   </p>
 </section>
 
+<!-- 2026 ORGANISATIONAL PROGRESS REPORT -->
 <section>
-  <h2>8. Contact Information</h2>
+  <h2>8. 2026 Organisational Progress Report</h2>
+
+  <p>
+    The year 2026 marked an important period of organisational
+    establishment and development for Green Circular Lab (GBL).
+    During this period, the initiative focused on strengthening
+    its identity, defining its priorities and building foundations
+    for future community programmes.
+  </p>
+
+  <div class="report">
+    <h3>Organisational Identity</h3>
+    <p>
+      GBL established its organisational name, vision, mission,
+      objectives and core values, providing a foundation for its
+      environmental, technology and entrepreneurship work.
+    </p>
+  </div>
+
+  <div class="report">
+    <h3>Governance and Institutional Development</h3>
+    <p>
+      Work progressed on organisational governance, leadership
+      responsibilities, policies and accountability systems
+      intended to support responsible organisational development.
+    </p>
+  </div>
+
+  <div class="report">
+    <h3>Digital Presence</h3>
+    <p>
+      GBL developed an online presence through its website,
+      creating a platform to communicate its identity, objectives,
+      programmes and organisational information.
+    </p>
+  </div>
+
+  <div class="report">
+    <h3>Programme Development</h3>
+    <p>
+      GBL developed programme concepts in environmental conservation,
+      climate action, waste management, digital innovation,
+      ICT skills and youth entrepreneurship.
+    </p>
+  </div>
+
+  <div class="report">
+    <h3>Funding and Partnership Engagement</h3>
+    <p>
+      GBL explored funding opportunities, mentorship and potential
+      institutional partnerships to strengthen its capacity
+      and support future programme implementation.
+    </p>
+  </div>
+
+  <h3>Priorities for 2027</h3>
+  <ul>
+    <li>Continue strengthening governance and organisational systems.</li>
+    <li>Advance registration and institutional development processes.</li>
+    <li>Build appropriate partnerships and mentorship relationships.</li>
+    <li>Mobilise resources for environmental and ICT initiatives.</li>
+    <li>Prepare practical community programmes in Kyangwali and surrounding communities.</li>
+    <li>Strengthen monitoring, evaluation and accountability systems.</li>
+  </ul>
+
+  <p>
+    <strong>Reporting note:</strong> This section describes
+    organisational development and programme preparation during
+    2026. It does not claim completed field activities, confirmed
+    partnerships, audited results or measured beneficiary outcomes.
+  </p>
+</section>
+
+<section>
+  <h2>9. Contact Information</h2>
+
   <p><strong>Organisation:</strong> Green Circular Lab (GBL)</p>
   <p><strong>Country:</strong> Uganda</p>
   <p><strong>Email:</strong> tuhaiseatugonza4@gmail.com</p>
   <p><strong>Phone / WhatsApp:</strong> +256 764 915 894</p>
-  <p><strong>Website:</strong>
+
+  <p>
+    <strong>Website:</strong>
     <a href="https://tuhaiseatugonza4-gif.github.io/gbl-website/">
       Visit GBL Website
     </a>
@@ -240,6 +552,52 @@ footer a { color: #d7f5a3; }
   <p>© 2026 Green Circular Lab (GBL). All Rights Reserved.</p>
   <p>Integrity in Action. Transparency in Leadership.</p>
 </footer>
+
+<script>
+let currentSlide = 0;
+let slideTimer;
+
+const slides = document.querySelectorAll(".slide");
+const dots = document.querySelectorAll(".dot");
+const slider = document.getElementById("gblSlider");
+
+function showSlide(index) {
+  slides[currentSlide].classList.remove("active");
+  dots[currentSlide].classList.remove("active");
+
+  currentSlide = (index + slides.length) % slides.length;
+
+  slides[currentSlide].classList.add("active");
+  dots[currentSlide].classList.add("active");
+
+  resetTimer();
+}
+
+function changeSlide(direction) {
+  showSlide(currentSlide + direction);
+}
+
+function startTimer() {
+  slideTimer = setInterval(function() {
+    showSlide(currentSlide + 1);
+  }, 5000);
+}
+
+function resetTimer() {
+  clearInterval(slideTimer);
+  startTimer();
+}
+
+slider.addEventListener("mouseenter", function() {
+  clearInterval(slideTimer);
+});
+
+slider.addEventListener("mouseleave", function() {
+  resetTimer();
+});
+
+startTimer();
+</script>
 
 </body>
 </html>
