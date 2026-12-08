@@ -4,39 +4,46 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
 <title>Our Beneficiaries | Green Circular Lab</title>
-
 <meta name="description" content="Discover the target beneficiary communities of Green Circular Lab in Uganda.">
 
 <style>
-* {
-    box-sizing: border-box;
+:root {
+    --gold: #D4AF37;
+    --gold-dark: #A87912;
+    --gold-light: #FFF7DF;
+    --green: #17472B;
+    --deep-green: #10351F;
+    --cream: #FCFAF2;
 }
+
+* { box-sizing: border-box; }
 
 body {
     margin: 0;
     font-family: Arial, sans-serif;
     line-height: 1.7;
     color: #26352c;
-    background: #f5f8f5;
+    background: var(--cream);
 }
 
 header {
-    background: #124d2b;
+    background: linear-gradient(120deg,#173F28,#8B6818);
     color: white;
     text-align: center;
-    padding: 25px 15px;
+    padding: 28px 15px;
+    border-bottom: 4px solid var(--gold);
 }
 
-header h1 {
-    margin: 0;
-}
+header h1 { margin: 0; }
 
 nav {
-    background: #0c3920;
+    background: #49370E;
     padding: 15px;
     text-align: center;
+    position: sticky;
+    top: 0;
+    z-index: 100;
 }
 
 nav a {
@@ -49,18 +56,19 @@ nav a {
 }
 
 nav a:hover {
-    color: #ffdf00;
+    color: #F5D76E;
     transform: translateY(-3px);
 }
 
 .hero {
     background:
-    linear-gradient(#002b18bb,#002b18bb),
+    linear-gradient(#392A08bb,#392A08bb),
     url("https://images.unsplash.com/photo-1521737711867-e3b97375f902?auto=format&fit=crop&w=1600&q=80")
     center/cover;
     padding: 85px 20px;
     text-align: center;
     color: white;
+    border-bottom: 4px solid var(--gold);
 }
 
 .hero h2 {
@@ -77,6 +85,7 @@ nav a:hover {
 .intro {
     background: white;
     padding: 28px;
+    border: 1px solid #E5D39A;
     border-radius: 14px;
     text-align: center;
     box-shadow: 0 4px 15px #00000010;
@@ -84,7 +93,7 @@ nav a:hover {
 
 .section-title {
     text-align: center;
-    color: #176b38;
+    color: var(--gold-dark);
     font-size: 30px;
     margin: 45px 0 25px;
 }
@@ -100,6 +109,8 @@ nav a:hover {
     background: white;
     width: 245px;
     padding: 28px 20px;
+    border: 1px solid #E5D39A;
+    border-bottom: 4px solid var(--gold);
     border-radius: 15px;
     text-align: center;
     box-shadow: 0 4px 15px #00000012;
@@ -108,18 +119,18 @@ nav a:hover {
 
 .beneficiary-card:hover {
     transform: translateY(-8px);
-    box-shadow: 0 10px 25px #00000020;
+    box-shadow: 0 10px 25px #D4AF3740;
 }
 
 .beneficiary-card h3 {
-    color: #176b38;
+    color: var(--gold-dark);
     min-height: 48px;
 }
 
 .counter {
     font-size: 45px;
     font-weight: 800;
-    color: #176b38;
+    color: var(--gold-dark);
     font-variant-numeric: tabular-nums;
 }
 
@@ -129,66 +140,80 @@ nav a:hover {
 }
 
 .total-card {
-    background: #124d2b;
+    background: linear-gradient(120deg,#17472B,#8B6818);
     color: white;
     max-width: 470px;
     margin: 40px auto;
     padding: 30px;
+    border: 2px solid var(--gold);
     border-radius: 17px;
     text-align: center;
+    box-shadow: 0 8px 20px #D4AF3730;
 }
 
 .total-card h3,
 .total-card .counter,
 .total-card p {
-    color: white;
+    color: #FFF7DF;
 }
 
-.total-card .counter {
-    font-size: 55px;
-}
+.total-card .counter { font-size: 55px; }
 
 .note {
     max-width: 800px;
     margin: 30px auto;
     padding: 20px;
-    background: #fff6d9;
-    border-left: 5px solid #d3a400;
+    background: var(--gold-light);
+    border-left: 5px solid var(--gold);
     border-radius: 8px;
 }
 
 .commitment {
     background: white;
+    border: 1px solid #E5D39A;
+    border-bottom: 4px solid var(--gold);
     padding: 30px;
     border-radius: 14px;
     margin-top: 45px;
     text-align: center;
 }
 
+.back-link {
+    display: block;
+    max-width: 450px;
+    margin: 35px auto;
+    padding: 17px;
+    text-align: center;
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+    background: linear-gradient(120deg,#17472B,#8B6818);
+    border: 2px solid var(--gold);
+    border-radius: 12px;
+    transition: .3s;
+}
+
+.back-link:hover {
+    transform: translateY(-5px);
+}
+
 footer {
-    background: #103c24;
+    background: linear-gradient(120deg,#173F28,#49370E);
     color: white;
     text-align: center;
     padding: 30px 15px;
+    border-top: 4px solid var(--gold);
 }
 
-footer a {
-    color: #ffdf00;
-}
+footer a { color: #F5D76E; }
 
 @media(max-width:600px) {
-    .hero h2 {
-        font-size: 29px;
-    }
-
+    .hero h2 { font-size: 29px; }
     .beneficiary-card {
         width: 100%;
         max-width: 340px;
     }
-
-    .section-title {
-        font-size: 25px;
-    }
+    .section-title { font-size: 25px; }
 }
 
 @media(prefers-reduced-motion:reduce) {
@@ -226,14 +251,12 @@ footer a {
 
 <section class="intro">
     <h2>Who We Aim to Serve</h2>
-
     <p>
     Green Circular Lab aims to support refugees and surrounding
     host communities in Uganda through environmental conservation,
     digital skills, innovation, entrepreneurship and inclusive
     community development.
     </p>
-
     <p>
     Our proposed beneficiary targets prioritise people who may
     face barriers to accessing education, technology,
@@ -293,25 +316,27 @@ footer a {
 
 <section class="commitment">
     <h2 class="section-title">Our Commitment to Inclusion</h2>
-
     <p>
     GBL seeks to promote equal opportunities for refugees,
     host-community members, young people, women, girls and
     learners. We aim to ensure that our programmes are
     accessible, inclusive and responsive to community needs.
     </p>
-
     <p>
     Beneficiary targets will be reviewed as programmes
     develop and reliable participation records become available.
     </p>
 </section>
 
+<a class="back-link" href="governance.html">
+    ← BACK TO GOVERNANCE AND LEADERSHIP
+</a>
+
 </main>
 
 <footer>
     <h3>GREEN CIRCULAR LAB (GBL)</h3>
-    <p>Innovating Today for a Greener and Better Tomorrow.</p>
+    <p>Building a Greener, Smarter and More Inclusive Future.</p>
     <p>Email: tuhaiseatugonza4@gmail.com</p>
     <p>
         <a href="index.html">Home</a> |
@@ -323,7 +348,6 @@ footer a {
 
 <script>
 document.addEventListener("DOMContentLoaded", function() {
-
     const counters = document.querySelectorAll(".counter");
     const reducedMotion = window.matchMedia(
         "(prefers-reduced-motion: reduce)"
@@ -331,7 +355,6 @@ document.addEventListener("DOMContentLoaded", function() {
 
     function animateCounter(counter) {
         if (counter.dataset.started === "true") return;
-
         counter.dataset.started = "true";
 
         const target = Number(counter.dataset.target);
@@ -381,7 +404,6 @@ document.addEventListener("DOMContentLoaded", function() {
     } else {
         counters.forEach(animateCounter);
     }
-
 });
 </script>
 
