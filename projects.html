@@ -4,14 +4,12 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="gbl-page-version" content="2026-12-08-gbl-v2">
 
 <title>Projects and Programmes | Green Circular Lab</title>
-<meta name="description" content="Green Circular Lab programmes in environmental conservation, climate action, ICT, entrepreneurship and community empowerment.">
 
 <style>
-* {
-    box-sizing: border-box;
-}
+* { box-sizing: border-box; }
 
 body {
     margin: 0;
@@ -25,24 +23,19 @@ header {
     background: white;
     padding: 20px;
     text-align: center;
+    position: relative;
+    z-index: 2;
 }
 
-header h1 {
-    color: #075b35;
-    margin: 0;
-    font-size: 30px;
-}
-
-header p {
-    color: #32834c;
-    margin: 5px;
-    font-style: italic;
-}
+header h1 { color: #075b35; margin: 0; }
+header p { color: #32834c; }
 
 nav {
     background: #064526;
     text-align: center;
     padding: 15px 8px;
+    position: relative;
+    z-index: 2;
 }
 
 nav a {
@@ -53,34 +46,29 @@ nav a {
     display: inline-block;
 }
 
-nav a:hover {
-    color: #b7ef76;
-}
+nav a:hover { color: #ffdf00; }
 
 .hero {
     background:
     linear-gradient(rgba(0,55,25,.65),rgba(0,55,25,.65)),
     url("https://images.unsplash.com/photo-1441974231531-c6227db76b6e?w=1600")
     center/cover;
-
     color: white;
     text-align: center;
     padding: 100px 20px;
+    position: relative;
+    z-index: 1;
 }
 
-.hero h2 {
-    font-size: 42px;
-    margin: 0;
-}
-
-.hero p {
-    font-size: 20px;
-}
+.hero h2 { font-size: 42px; margin: 0; }
+.hero p { font-size: 20px; }
 
 .container {
     max-width: 1200px;
     margin: auto;
     padding: 25px 18px;
+    position: relative;
+    z-index: 1;
 }
 
 .section-title {
@@ -90,13 +78,14 @@ nav a:hover {
     font-size: 29px;
 }
 
-.intro {
+.intro, .project-section, .contact {
     background: white;
     padding: 25px;
     border-radius: 12px;
-    text-align: center;
     box-shadow: 0 3px 12px #00000010;
 }
+
+.intro { text-align: center; }
 
 .programmes {
     display: grid;
@@ -112,9 +101,7 @@ nav a:hover {
     transition: transform .4s ease;
 }
 
-.card:hover {
-    transform: translateY(-7px);
-}
+.card:hover { transform: translateY(-7px); }
 
 .card img {
     width: 100%;
@@ -123,18 +110,8 @@ nav a:hover {
     display: block;
 }
 
-.card-content {
-    padding: 20px;
-}
-
-.card h3 {
-    color: #08743f;
-    margin-top: 0;
-}
-
-.card p {
-    font-size: 15px;
-}
+.card-content { padding: 20px; }
+.card h3 { color: #08743f; margin-top: 0; }
 
 .status {
     display: inline-block;
@@ -146,16 +123,8 @@ nav a:hover {
     font-weight: bold;
 }
 
-.project-section {
-    background: white;
-    border-radius: 12px;
-    padding: 25px;
-    margin-top: 35px;
-}
-
-.project-section h2 {
-    color: #075b35;
-}
+.project-section { margin-top: 35px; }
+.project-section h2 { color: #075b35; }
 
 .project-list {
     display: grid;
@@ -171,30 +140,24 @@ nav a:hover {
     transition: transform .4s ease;
 }
 
-.project-item:hover {
-    transform: translateY(-5px);
-}
-
-.project-item h3 {
-    color: #075b35;
-}
+.project-item:hover { transform: translateY(-5px); }
+.project-item h3 { color: #075b35; }
 
 .partnership {
     background:
     linear-gradient(rgba(0,65,30,.83),rgba(0,65,30,.83)),
     url("https://images.unsplash.com/photo-1518495973542-4542c06a5843?w=1400")
     center/cover;
-
     color: white;
     text-align: center;
     padding: 65px 20px;
     margin-top: 35px;
     border-radius: 12px;
+    position: relative;
+    z-index: 1;
 }
 
-.partnership h2 {
-    font-size: 30px;
-}
+.partnership h2 { font-size: 30px; }
 
 .button {
     display: inline-block;
@@ -207,21 +170,14 @@ nav a:hover {
     font-weight: bold;
 }
 
-.button:hover {
-    background: #0a572d;
-}
+.button:hover { background: #0a572d; }
 
 .contact {
-    background: white;
-    padding: 25px;
     text-align: center;
     margin-top: 30px;
-    border-radius: 12px;
 }
 
-.contact h2 {
-    color: #075b35;
-}
+.contact h2 { color: #075b35; }
 
 footer {
     background: #063b25;
@@ -229,21 +185,18 @@ footer {
     text-align: center;
     padding: 25px 15px;
     margin-top: 30px;
+    position: relative;
+    z-index: 1;
 }
 
-footer a {
-    color: #b7ef76;
-}
+footer a { color: #ffdf00; }
 
-/* ALL TEXT TRANSITION EFFECTS */
+/* TEXT TRANSITIONS */
 
 .gbl-text-reveal {
     opacity: 0;
     transform: translateY(25px);
-    transition:
-        opacity .9s ease,
-        transform .9s ease,
-        color .5s ease;
+    transition: opacity .9s ease, transform .9s ease;
 }
 
 .gbl-text-reveal.gbl-visible {
@@ -251,61 +204,79 @@ footer a {
     transform: translateY(0);
 }
 
-h1, h2, h3, p, a, span, strong {
-    transition:
-        color .5s ease,
-        transform .5s ease,
-        letter-spacing .5s ease;
+/* UGANDA FLAG DISCO LIGHTS */
+
+#gbl-disco {
+    position: fixed;
+    inset: 0;
+    z-index: 9999;
+    pointer-events: none;
+    overflow: hidden;
+    opacity: .24;
+    mix-blend-mode: screen;
 }
 
-nav a:hover,
-.button:hover {
-    transform: translateY(-4px);
-    letter-spacing: 1px;
+#gbl-disco span {
+    position: absolute;
+    width: 300px;
+    height: 300px;
+    border-radius: 50%;
+    filter: blur(65px);
+    animation: ugandaLights 7s infinite alternate ease-in-out;
 }
 
-.card h3:hover,
-.project-item h3:hover {
-    color: #16813e;
-    transform: translateX(5px);
+#gbl-disco span:nth-child(1) {
+    background: #ff0000;
+    left: 5%;
+    top: 10%;
 }
 
-.card p:hover,
-.project-item p:hover {
-    transform: translateX(3px);
+#gbl-disco span:nth-child(2) {
+    background: #ffdf00;
+    right: 5%;
+    top: 30%;
+    animation-delay: -2s;
 }
 
-/* MOBILE RESPONSIVENESS */
+#gbl-disco span:nth-child(3) {
+    background: #171717;
+    left: 40%;
+    bottom: 5%;
+    animation-delay: -4s;
+}
+
+@keyframes ugandaLights {
+    0% { transform: translate(0,0) scale(.7); }
+    50% { transform: translate(35vw,20vh) scale(1.2); }
+    100% { transform: translate(-15vw,-15vh) scale(.85); }
+}
 
 @media(max-width:600px) {
-    .hero h2 {
-        font-size: 29px;
-    }
-
-    .hero {
-        padding: 65px 15px;
-    }
-
-    header h1 {
-        font-size: 23px;
-    }
+    .hero h2 { font-size: 29px; }
+    .hero { padding: 65px 15px; }
+    header h1 { font-size: 23px; }
 }
 
-/* ACCESSIBILITY */
-
 @media(prefers-reduced-motion:reduce) {
-    .gbl-text-reveal,
-    h1, h2, h3, p, a, span, strong {
-        transition: none !important;
-        transform: none !important;
+    *, *::before, *::after {
         animation: none !important;
-        opacity: 1 !important;
+        transition: none !important;
+    }
+    .gbl-text-reveal {
+        opacity: 1;
+        transform: none;
     }
 }
 </style>
 </head>
 
 <body>
+
+<div id="gbl-disco" aria-hidden="true">
+    <span></span>
+    <span></span>
+    <span></span>
+</div>
 
 <header>
     <h1>GREEN CIRCULAR LAB (GBL)</h1>
@@ -329,14 +300,12 @@ nav a:hover,
 
 <section class="intro">
     <h2 class="section-title">What We Do</h2>
-
     <p>
     Green Circular Lab (GBL) is committed to promoting
     sustainable development through environmental
     conservation, climate action, digital innovation,
     entrepreneurship and community empowerment.
     </p>
-
     <p>
     We seek to work with young people, women, communities,
     institutions and development partners to create
@@ -398,12 +367,10 @@ nav a:hover,
 
 <section class="project-section">
     <h2>Our Proposed Projects</h2>
-
     <p>
-    The following are project concepts that GBL intends
-    to develop and implement in collaboration with
-    communities and development partners. They are
-    not presented as completed projects.
+    These are project concepts that GBL intends to develop
+    and implement in collaboration with communities and
+    development partners. They are not presented as completed projects.
     </p>
 
     <div class="project-list">
@@ -437,31 +404,31 @@ nav a:hover,
 
 <section class="partnership">
     <h2>Partner With Green Circular Lab</h2>
-
     <p>
-    We welcome collaboration with government
-    institutions, NGOs, schools, universities,
-    companies, donors and development partners.
+    We welcome collaboration with government institutions,
+    NGOs, schools, universities, companies, donors and
+    development partners.
     </p>
-
     <p>
-    Together, we can support environmental
-    sustainability, digital transformation
-    and inclusive community development.
+    Together, we can support environmental sustainability,
+    digital transformation and inclusive community development.
     </p>
-
     <a class="button"
-    href="mailto:tuhaiseatugonza4@gmail.com?subject=GBL%20Partnership%20Enquiry">
-    Become Our Partner
+       href="mailto:tuhaiseatugonza4@gmail.com?subject=GBL%20Partnership%20Enquiry">
+       Become Our Partner
     </a>
 </section>
 
 <section class="contact" id="contact">
     <h2>Contact Green Circular Lab</h2>
     <p><strong>Country:</strong> Uganda</p>
-    <p><strong>Email:</strong> <a href="mailto:tuhaiseatugonza4@gmail.com">tuhaiseatugonza4@gmail.com</a></p>
+    <p><strong>Email:</strong>
+       <a href="mailto:tuhaiseatugonza4@gmail.com">tuhaiseatugonza4@gmail.com</a>
+    </p>
     <p><strong>Phone / WhatsApp:</strong> +256 764 915 894</p>
-    <p><strong>Website:</strong> <a href="https://tuhaiseatugonza4-gif.github.io/gbl-website/">Visit GBL Website</a></p>
+    <p><strong>Website:</strong>
+       <a href="https://tuhaiseatugonza4-gif.github.io/gbl-website/">Visit GBL Website</a>
+    </p>
 </section>
 
 </main>
@@ -474,39 +441,68 @@ nav a:hover,
 <script>
 document.addEventListener("DOMContentLoaded", function () {
 
+    /* Reveal text as visitors scroll */
     const elements = document.querySelectorAll(
         "header h1, header p, nav a, .hero h2, .hero p, main h2, main h3, main p, main a, .status, footer p"
     );
 
-    if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) {
-        return;
-    }
+    if (!window.matchMedia("(prefers-reduced-motion: reduce)").matches &&
+        "IntersectionObserver" in window) {
 
-    if (!("IntersectionObserver" in window)) {
-        return;
-    }
-
-    const observer = new IntersectionObserver(
-        function (entries, observer) {
-
-            entries.forEach(function (entry) {
-
+        const observer = new IntersectionObserver(function(entries) {
+            entries.forEach(function(entry) {
                 if (entry.isIntersecting) {
                     entry.target.classList.add("gbl-visible");
                     observer.unobserve(entry.target);
                 }
-
             });
+        }, { threshold: 0.12 });
 
-        },
-        { threshold: 0.12 }
-    );
+        elements.forEach(function(element) {
+            element.classList.add("gbl-text-reveal");
+            observer.observe(element);
+        });
+    }
 
-    elements.forEach(function (element) {
-        element.classList.add("gbl-text-reveal");
-        observer.observe(element);
-    });
+    /* Check whether GitHub Pages has published a new version */
+    const pageUrl = location.href.split("?")[0];
+    let checking = false;
 
+    async function checkForUpdates() {
+        if (checking || document.visibilityState !== "visible") return;
+        checking = true;
+
+        try {
+            const response = await fetch(
+                pageUrl + "?gbl_check=" + Date.now(),
+                { cache: "no-store" }
+            );
+
+            if (!response.ok) return;
+
+            const latest = await response.text();
+
+            const marker = '<meta name="gbl-page-version" content="';
+            const start = latest.indexOf(marker);
+
+            if (start === -1) return;
+
+            const from = start + marker.length;
+            const end = latest.indexOf('"', from);
+            const latestVersion = latest.slice(from, end);
+
+            if (latestVersion !== "2026-12-08-gbl-v2") {
+                location.reload();
+            }
+
+        } catch (error) {
+            console.log("GBL update check temporarily unavailable.");
+        } finally {
+            checking = false;
+        }
+    }
+
+    setInterval(checkForUpdates, 60000);
 });
 </script>
 
