@@ -5,145 +5,542 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Governance & Leadership | Green Circular Lab</title>
+<meta name="description" content="Meet the leadership and governance team of Green Circular Lab Uganda.">
+
 <style>
-*{box-sizing:border-box}
-body{margin:0;font-family:Arial,sans-serif;color:#26352c;line-height:1.7;background:#f5f8f5}
-header{background:#124d2b;color:white;padding:25px 7%;text-align:center}
-header h1{margin:0}
-nav{background:#0c3920;padding:15px;text-align:center}
-nav a{color:white;text-decoration:none;margin:0 10px;font-weight:bold}
-.hero{background:linear-gradient(#0008,#0008),url('https://images.unsplash.com/photo-1521737711867-e3b97375f902?auto=format&fit=crop&w=1600&q=80') center/cover;color:white;text-align:center;padding:100px 20px}
-.hero h2{font-size:38px}
-.container{max-width:1100px;margin:auto;padding:35px 20px}
-h2{color:#176b38}
-.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:22px}
-.card{background:white;padding:25px;border-radius:12px;box-shadow:0 3px 12px #0001}
-.card img{width:100%;height:170px;object-fit:cover;border-radius:8px}
-.notice{background:#e6f3e9;border-left:5px solid #238344;padding:18px;margin:25px 0}
-footer{background:#103c24;color:white;text-align:center;padding:25px}
-footer a{color:white}
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    color: #26352c;
+    line-height: 1.7;
+    background: #f5f8f5;
+}
+
+header {
+    background: #124d2b;
+    color: white;
+    padding: 25px 7%;
+    text-align: center;
+}
+
+header h1 {
+    margin: 0;
+}
+
+header p {
+    margin-bottom: 0;
+}
+
+nav {
+    background: #0c3920;
+    padding: 15px;
+    text-align: center;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 7px 10px;
+    font-weight: bold;
+    display: inline-block;
+    transition: .3s;
+}
+
+nav a:hover {
+    color: #ffdf00;
+    transform: translateY(-3px);
+}
+
+.hero {
+    background:
+    linear-gradient(#002b18bb,#002b18bb),
+    url("https://images.unsplash.com/photo-1521737711867-e3b97375f902?auto=format&fit=crop&w=1600&q=80")
+    center/cover;
+    color: white;
+    text-align: center;
+    padding: 90px 20px;
+}
+
+.hero h2 {
+    font-size: 40px;
+    margin-bottom: 10px;
+}
+
+.container {
+    max-width: 1200px;
+    margin: auto;
+    padding: 35px 20px;
+}
+
+.section-title {
+    text-align: center;
+    color: #176b38;
+    margin: 45px 0 25px;
+    font-size: 30px;
+}
+
+.intro {
+    background: white;
+    padding: 25px;
+    border-radius: 12px;
+    box-shadow: 0 3px 12px #0001;
+}
+
+.leaders {
+    display: grid;
+    grid-template-columns: repeat(auto-fit,minmax(245px,1fr));
+    gap: 24px;
+}
+
+.leader-card {
+    background: white;
+    border-radius: 13px;
+    overflow: hidden;
+    box-shadow: 0 4px 15px #00000012;
+    transition: transform .35s, box-shadow .35s;
+    text-align: center;
+}
+
+.leader-card:hover {
+    transform: translateY(-7px);
+    box-shadow: 0 9px 24px #00000020;
+}
+
+.leader-card img {
+    width: 100%;
+    height: 270px;
+    object-fit: cover;
+    display: block;
+}
+
+.leader-card h3 {
+    color: #145b30;
+    margin: 15px 10px 5px;
+}
+
+.leader-card .position {
+    color: #b17a00;
+    font-weight: bold;
+    margin: 5px 10px;
+}
+
+.leader-card p {
+    padding: 0 18px 20px;
+    margin-top: 8px;
+}
+
+.founder-card {
+    grid-column: 1 / -1;
+    max-width: 650px;
+    width: 100%;
+    justify-self: center;
+}
+
+.founder-card img {
+    height: 390px;
+    object-position: center 35%;
+}
+
+.leader-tag {
+    display: inline-block;
+    background: #e6f3e9;
+    color: #176b38;
+    border-radius: 20px;
+    padding: 5px 12px;
+    font-size: 12px;
+    font-weight: bold;
+    margin: 8px;
+}
+
+.cards {
+    display: grid;
+    grid-template-columns: repeat(auto-fit,minmax(230px,1fr));
+    gap: 20px;
+}
+
+.card {
+    background: white;
+    padding: 23px;
+    border-radius: 12px;
+    box-shadow: 0 3px 12px #0001;
+}
+
+.card h3 {
+    color: #176b38;
+    margin-top: 0;
+}
+
+.structure {
+    background: white;
+    border-radius: 12px;
+    padding: 25px;
+    box-shadow: 0 3px 12px #0001;
+}
+
+.structure-item {
+    padding: 15px;
+    border-left: 5px solid #238344;
+    background: #f0f7f0;
+    margin: 14px 0;
+    border-radius: 5px;
+}
+
+.notice {
+    background: #fff6d9;
+    border-left: 5px solid #d3a400;
+    padding: 18px;
+    margin: 30px 0;
+    border-radius: 6px;
+}
+
+footer {
+    background: #103c24;
+    color: white;
+    text-align: center;
+    padding: 30px 15px;
+}
+
+footer a {
+    color: #ffdf00;
+}
+
+.reveal {
+    opacity: 0;
+    transform: translateY(25px);
+    transition: opacity .8s ease, transform .8s ease;
+}
+
+.reveal.visible {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+@media(max-width:600px) {
+    .hero h2 {
+        font-size: 29px;
+    }
+
+    .founder-card img {
+        height: 280px;
+    }
+
+    .section-title {
+        font-size: 25px;
+    }
+}
+
+@media(prefers-reduced-motion:reduce) {
+    *, *::before, *::after {
+        animation: none !important;
+        transition: none !important;
+    }
+
+    .reveal {
+        opacity: 1;
+        transform: none;
+    }
+}
 </style>
 </head>
+
 <body>
 
 <header>
-<h1>GREEN CIRCULAR LAB (GBL)</h1>
-<p>Innovating Today for a Greener and Better Tomorrow</p>
+    <h1>GREEN CIRCULAR LAB (GBL)</h1>
+    <p>Innovating Today for a Greener and Better Tomorrow</p>
 </header>
 
 <nav>
-<a href="index.html">Home</a>
-<a href="about.html">About Us</a>
-<a href="projects.html">Projects</a>
-<a href="finance.html">Finance</a>
-<a href="governance.html">Governance</a>
-<a href="contact.html">Contact</a>
+    <a href="index.html">Home</a>
+    <a href="about.html">About Us</a>
+    <a href="projects.html">Projects</a>
+    <a href="finance.html">Finance</a>
+    <a href="governance.html">Governance</a>
+    <a href="policies.html">Policies</a>
+    <a href="contact.html">Contact</a>
 </nav>
 
 <section class="hero">
-<h2>Governance & Leadership</h2>
-<p>Integrity in Action. Transparency in Leadership. Sustainability in Development.</p>
+    <h2>Governance & Leadership</h2>
+    <p>Integrity in Action. Transparency in Leadership. Sustainability in Development.</p>
 </section>
 
-<div class="container">
+<main class="container">
 
-<section>
-<h2>Our Governance Approach</h2>
-<p>
-Green Circular Lab (GBL) is committed to responsible leadership,
-ethical conduct, transparency and accountability. Our governance
-approach is intended to ensure that organisational decisions,
-resources and programmes serve our mission and the communities
-we seek to support.
-</p>
+<section class="intro reveal">
+    <h2>Our Governance Approach</h2>
+
+    <p>
+    Green Circular Lab (GBL) is committed to responsible
+    leadership, ethical conduct, transparency and accountability.
+    Our governance approach aims to ensure that organisational
+    decisions, resources and programmes serve our mission and
+    the communities we seek to support.
+    </p>
+
+    <p>
+    Our leadership team supports organisational development,
+    strategic direction, responsible management and the
+    promotion of inclusive community participation.
+    </p>
 </section>
 
-<section>
-<h2>Leadership and Management</h2>
-<div class="cards">
-<div class="card">
-<img src="https://images.unsplash.com/photo-1560250097-0b93528c311a?auto=format&fit=crop&w=700&q=80" alt="Leadership meeting">
-<h3>Founder and Executive Leadership</h3>
-<p>Provides strategic direction, promotes the mission and coordinates organisational development.</p>
-</div>
+<h2 class="section-title">Meet Our Leadership Team</h2>
 
-<div class="card">
-<img src="https://images.unsplash.com/photo-1528605248644-14dd04022da1?auto=format&fit=crop&w=700&q=80" alt="Team meeting">
-<h3>Programme Management</h3>
-<p>Coordinates programme planning, implementation, monitoring and reporting.</p>
-</div>
+<section class="leaders">
 
-<div class="card">
-<img src="https://images.unsplash.com/photo-1556761175-b413da4baf72?auto=format&fit=crop&w=700&q=80" alt="Team collaboration">
-<h3>Administration and Operations</h3>
-<p>Supports records management, communication, logistics and day-to-day operations.</p>
-</div>
-</div>
+    <!-- FOUNDER AND CEO -->
+    <article class="leader-card founder-card reveal">
+        <img src="founder-ceo.jpg"
+             alt="Atugonza Tuhaise, Founder and CEO of Green Circular Lab">
+
+        <span class="leader-tag">Founder and CEO</span>
+
+        <h3>Atugonza Tuhaise</h3>
+
+        <p class="position">
+            Founder, Chief Executive Officer and Chairperson
+        </p>
+
+        <p>
+        Provides the founding vision and strategic leadership
+        of Green Circular Lab. Supports organisational
+        development, represents the initiative and coordinates
+        its mission in environmental sustainability,
+        technology, entrepreneurship and community empowerment.
+        </p>
+    </article>
+
+    <!-- VICE CHAIRPERSON -->
+    <article class="leader-card reveal">
+        <div style="height:170px;background:#e8f1e9;display:flex;align-items:center;justify-content:center;">
+            <span style="font-size:55px;color:#176b38;">👤</span>
+        </div>
+        <h3>Ayesiga Katabazi</h3>
+        <p class="position">Vice Chairperson</p>
+        <p>
+        Supports governance oversight, leadership coordination
+        and organisational decision-making, and assists the
+        Chairperson in providing strategic direction.
+        </p>
+    </article>
+
+    <!-- SECRETARY -->
+    <article class="leader-card reveal">
+        <div style="height:170px;background:#e8f1e9;display:flex;align-items:center;justify-content:center;">
+            <span style="font-size:55px;color:#176b38;">👤</span>
+        </div>
+        <h3>Kusiima Mugisa</h3>
+        <p class="position">Secretary</p>
+        <p>
+        Supports meeting documentation, organisational
+        correspondence, record keeping and communication
+        of governance decisions.
+        </p>
+    </article>
+
+    <!-- TREASURER -->
+    <article class="leader-card reveal">
+        <div style="height:170px;background:#e8f1e9;display:flex;align-items:center;justify-content:center;">
+            <span style="font-size:55px;color:#176b38;">👤</span>
+        </div>
+        <h3>Kunihira Rosset</h3>
+        <p class="position">Treasurer</p>
+        <p>
+        Supports financial documentation, budget oversight,
+        financial accountability and responsible use of
+        organisational resources.
+        </p>
+    </article>
+
+    <!-- FOUNDING MEMBERS -->
+    <article class="leader-card reveal">
+        <div style="height:170px;background:#e8f1e9;display:flex;align-items:center;justify-content:center;">
+            <span style="font-size:55px;color:#176b38;">👤</span>
+        </div>
+        <h3>Akandwanaho Fredrick</h3>
+        <p class="position">Founding Member</p>
+        <p>
+        Supports the founding vision and the development
+        of Green Circular Lab.
+        </p>
+    </article>
+
+    <article class="leader-card reveal">
+        <div style="height:170px;background:#e8f1e9;display:flex;align-items:center;justify-content:center;">
+            <span style="font-size:55px;color:#176b38;">👤</span>
+        </div>
+        <h3>Nisima Esther</h3>
+        <p class="position">Founding Member</p>
+        <p>
+        Contributes to the founding team and supports
+        the initiative's community-centred mission.
+        </p>
+    </article>
+
+    <article class="leader-card reveal">
+        <div style="height:170px;background:#e8f1e9;display:flex;align-items:center;justify-content:center;">
+            <span style="font-size:55px;color:#176b38;">👤</span>
+        </div>
+        <h3>Smith Izaac</h3>
+        <p class="position">Founding Member</p>
+        <p>
+        Supports the founding vision and organisational
+        development of Green Circular Lab.
+        </p>
+    </article>
+
 </section>
 
-<section>
-<h2>Proposed Organisational Structure</h2>
-<div class="card">
-<p><strong>1. Board of Directors / Governing Body</strong><br>
-Provides strategic oversight and governance.</p>
-<p><strong>2. Executive Leadership</strong><br>
-Provides organisational leadership and implements approved strategy.</p>
-<p><strong>3. Programme and Project Teams</strong><br>
-Coordinate environment, ICT, innovation and entrepreneurship activities.</p>
-<p><strong>4. Finance and Administration</strong><br>
-Supports financial management, documentation and administration.</p>
-<p><strong>5. Community Volunteers and Partners</strong><br>
-Support community engagement and programme delivery.</p>
-</div>
+<h2 class="section-title">Our Governance Structure</h2>
+
+<section class="structure reveal">
+
+    <div class="structure-item">
+        <strong>1. Chairperson and Governing Leadership</strong>
+        <p>
+        Provides leadership direction, governance oversight
+        and support for organisational accountability.
+        </p>
+    </div>
+
+    <div class="structure-item">
+        <strong>2. Executive Leadership</strong>
+        <p>
+        Coordinates organisational strategy, development,
+        representation and implementation of approved plans.
+        </p>
+    </div>
+
+    <div class="structure-item">
+        <strong>3. Programme and Project Teams</strong>
+        <p>
+        Support environmental conservation, climate action,
+        ICT, innovation and entrepreneurship activities.
+        </p>
+    </div>
+
+    <div class="structure-item">
+        <strong>4. Finance and Administration</strong>
+        <p>
+        Supports financial records, budgeting,
+        documentation and administrative operations.
+        </p>
+    </div>
+
+    <div class="structure-item">
+        <strong>5. Community Volunteers and Collaborators</strong>
+        <p>
+        Support community engagement, awareness and
+        programme activities when agreed.
+        </p>
+    </div>
+
 </section>
 
-<section>
-<h2>Core Governance Principles</h2>
-<div class="cards">
-<div class="card">
-<h3>Transparency</h3>
-<p>Promoting openness in decision-making, reporting and organisational operations.</p>
-</div>
-<div class="card">
-<h3>Accountability</h3>
-<p>Taking responsibility for decisions, resources and programme outcomes.</p>
-</div>
-<div class="card">
-<h3>Integrity</h3>
-<p>Upholding honesty, ethical conduct and responsible leadership.</p>
-</div>
-<div class="card">
-<h3>Inclusiveness</h3>
-<p>Encouraging meaningful participation and equal opportunities.</p>
-</div>
-</div>
+<h2 class="section-title">Our Core Governance Principles</h2>
+
+<section class="cards">
+
+    <div class="card reveal">
+        <h3>Transparency</h3>
+        <p>
+        Promoting openness in decision-making,
+        reporting and organisational operations.
+        </p>
+    </div>
+
+    <div class="card reveal">
+        <h3>Accountability</h3>
+        <p>
+        Taking responsibility for decisions,
+        resources and programme outcomes.
+        </p>
+    </div>
+
+    <div class="card reveal">
+        <h3>Integrity</h3>
+        <p>
+        Upholding honesty, ethical conduct
+        and responsible leadership.
+        </p>
+    </div>
+
+    <div class="card reveal">
+        <h3>Inclusiveness</h3>
+        <p>
+        Encouraging meaningful participation
+        and equal opportunities.
+        </p>
+    </div>
+
 </section>
 
-<section>
-<h2>Our Commitment</h2>
-<p>
-GBL aims to develop appropriate governance policies, maintain
-accurate organisational records, promote responsible financial
-management and regularly review its programmes and performance.
-</p>
-<div class="notice">
-<strong>Organisational status notice:</strong>
-This page describes GBL's proposed governance framework.
-Leadership appointments, board membership and formal governance
-arrangements should be updated when officially established.
-</div>
+<section class="reveal">
+    <h2 class="section-title">Our Commitment</h2>
+
+    <p>
+    GBL aims to strengthen its governance systems,
+    maintain accurate organisational records, promote
+    responsible financial management and regularly
+    review its programmes and performance.
+    </p>
+
+    <div class="notice">
+        <strong>Organisational status:</strong>
+        Green Circular Lab is currently in the process
+        of registration. This webpage presents its
+        current leadership information and governance
+        framework. Formal legal status and governance
+        arrangements will be updated as applicable.
+    </div>
 </section>
 
-</div>
+</main>
 
 <footer>
-<h3>GREEN CIRCULAR LAB (GBL)</h3>
-<p>Building a Greener, Smarter and More Inclusive Future.</p>
-<p>Email: tuhaiseatugonza4@gmail.com</p>
-<p>WhatsApp: +256 764 915 894</p>
-<p><a href="index.html">Home</a> | <a href="contact.html">Contact Us</a></p>
-<p>&copy; 2026 Green Circular Lab. All Rights Reserved.</p>
+    <h3>GREEN CIRCULAR LAB (GBL)</h3>
+    <p>Building a Greener, Smarter and More Inclusive Future.</p>
+    <p>Email: tuhaiseatugonza4@gmail.com</p>
+    <p>WhatsApp: +256 764 915 894</p>
+    <p>
+        <a href="index.html">Home</a> |
+        <a href="contact.html">Contact Us</a>
+    </p>
+    <p>&copy; 2026 Green Circular Lab. All Rights Reserved.</p>
 </footer>
+
+<script>
+document.addEventListener("DOMContentLoaded", function() {
+
+    const items = document.querySelectorAll(".reveal");
+
+    if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) {
+        items.forEach(item => item.classList.add("visible"));
+        return;
+    }
+
+    if ("IntersectionObserver" in window) {
+        const observer = new IntersectionObserver(function(entries) {
+            entries.forEach(function(entry) {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add("visible");
+                    observer.unobserve(entry.target);
+                }
+            });
+        }, { threshold: 0.12 });
+
+        items.forEach(item => observer.observe(item));
+    } else {
+        items.forEach(item => item.classList.add("visible"));
+    }
+
+});
+</script>
 
 </body>
 </html>
