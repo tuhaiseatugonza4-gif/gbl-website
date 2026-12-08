@@ -1,0 +1,526 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Founder’s Story | Green Circular Lab</title>
+
+<style>
+:root {
+  --green: #17472b;
+  --dark: #10351f;
+  --gold: #d4af37;
+  --gold-dark: #a87912;
+  --cream: #fffaf0;
+  --white: #ffffff;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html { scroll-behavior: smooth; }
+
+body {
+  font-family: Arial, sans-serif;
+  background: var(--cream);
+  color: #25352a;
+  line-height: 1.7;
+}
+
+header {
+  background: linear-gradient(120deg, var(--dark), var(--green), #765b17);
+  color: white;
+  padding: 65px 20px;
+  text-align: center;
+  border-bottom: 5px solid var(--gold);
+}
+
+header h1 {
+  color: var(--gold);
+  font-size: clamp(30px, 5vw, 48px);
+  margin-bottom: 12px;
+}
+
+header p {
+  max-width: 750px;
+  margin: auto;
+  font-size: 17px;
+}
+
+nav {
+  background: var(--dark);
+  padding: 15px 10px;
+  text-align: center;
+  position: sticky;
+  top: 0;
+  z-index: 10;
+  border-bottom: 2px solid var(--gold);
+}
+
+nav a {
+  color: white;
+  text-decoration: none;
+  margin: 7px 12px;
+  font-weight: bold;
+  display: inline-block;
+}
+
+nav a:hover { color: var(--gold); }
+
+.container {
+  width: min(1100px, 92%);
+  margin: 45px auto;
+}
+
+.founder-intro {
+  display: grid;
+  grid-template-columns: 320px 1fr;
+  gap: 35px;
+  align-items: center;
+  background: white;
+  padding: 28px;
+  border-radius: 18px;
+  border: 1px solid #e8d69a;
+  box-shadow: 0 8px 25px rgba(0,0,0,.07);
+}
+
+.founder-photo {
+  width: 100%;
+  height: 350px;
+  object-fit: cover;
+  object-position: center;
+  border-radius: 14px;
+  border: 4px solid var(--gold);
+  background: #eee;
+}
+
+.eyebrow {
+  color: var(--gold-dark);
+  font-weight: bold;
+  text-transform: uppercase;
+  letter-spacing: 2px;
+  font-size: 13px;
+}
+
+h2 {
+  color: var(--green);
+  font-size: 29px;
+  margin: 8px 0 15px;
+}
+
+h3 {
+  color: var(--gold-dark);
+  margin: 18px 0 8px;
+}
+
+.story-section {
+  margin-top: 35px;
+  padding: 32px;
+  background: white;
+  border-left: 5px solid var(--gold);
+  border-radius: 12px;
+  box-shadow: 0 5px 18px rgba(0,0,0,.05);
+}
+
+.story-section p {
+  margin: 12px 0;
+}
+
+.timeline {
+  margin-top: 35px;
+  padding: 30px;
+  background: #f5efd9;
+  border-radius: 15px;
+}
+
+.timeline-item {
+  border-left: 3px solid var(--gold-dark);
+  padding: 5px 0 20px 22px;
+  margin-left: 8px;
+  position: relative;
+}
+
+.timeline-item::before {
+  content: "";
+  width: 13px;
+  height: 13px;
+  background: var(--gold);
+  border: 2px solid var(--green);
+  border-radius: 50%;
+  position: absolute;
+  left: -9px;
+  top: 10px;
+}
+
+.quote {
+  margin: 35px 0;
+  padding: 35px;
+  text-align: center;
+  background: linear-gradient(120deg, var(--dark), var(--green));
+  color: white;
+  border-radius: 15px;
+  border: 2px solid var(--gold);
+  font-size: 21px;
+  font-style: italic;
+}
+
+.quote strong {
+  display: block;
+  color: var(--gold);
+  margin-top: 15px;
+  font-size: 15px;
+  font-style: normal;
+}
+
+.cta {
+  text-align: center;
+  padding: 35px 20px;
+  background: #fff4d2;
+  border-radius: 15px;
+  margin: 35px 0;
+}
+
+.cta a {
+  display: inline-block;
+  margin-top: 15px;
+  background: var(--green);
+  color: white;
+  text-decoration: none;
+  padding: 12px 25px;
+  border-radius: 30px;
+  font-weight: bold;
+}
+
+.cta a:hover {
+  background: var(--gold-dark);
+}
+
+/* Online platforms */
+
+.online-links {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 18px;
+  margin-top: 25px;
+}
+
+.online-links a {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  padding: 22px;
+  text-decoration: none;
+  color: var(--green);
+  background: var(--cream);
+  border: 1px solid var(--gold);
+  border-radius: 14px;
+  transition: transform .3s, background .3s, box-shadow .3s;
+}
+
+.online-links a:hover {
+  transform: translateY(-7px);
+  background: #fff1c7;
+  box-shadow: 0 9px 22px rgba(0,0,0,.12);
+}
+
+.online-links a span {
+  font-size: 27px;
+}
+
+.online-links a strong {
+  color: var(--green);
+}
+
+.online-links a small {
+  color: #665b43;
+  line-height: 1.5;
+}
+
+footer {
+  background: var(--dark);
+  color: white;
+  text-align: center;
+  padding: 25px 15px;
+  border-top: 4px solid var(--gold);
+}
+
+footer span { color: var(--gold); }
+
+@media(max-width: 750px) {
+  .founder-intro {
+    grid-template-columns: 1fr;
+  }
+
+  .founder-photo {
+    height: 320px;
+    max-width: 350px;
+    margin: auto;
+  }
+
+  .story-section, .timeline {
+    padding: 22px;
+  }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+  <h1>The Founder’s Story</h1>
+  <p>
+    Discover the vision, inspiration and journey behind
+    Green Circular Lab.
+  </p>
+</header>
+
+<nav>
+  <a href="index.html">Home</a>
+  <a href="about.html">About Us</a>
+  <a href="founder.html">Founder’s Story</a>
+  <a href="projects.html">Our Projects</a>
+  <a href="governance.html">Governance</a>
+  <a href="contact.html">Contact</a>
+</nav>
+
+<main class="container">
+
+  <!-- FOUNDER INTRODUCTION -->
+
+  <section class="founder-intro">
+    <img
+      src="71524e65-faf4-4ef9-8142-33589bf67452.png"
+      alt="Founder and CEO of Green Circular Lab"
+      class="founder-photo"
+      onerror="this.style.display='none';"
+    >
+
+    <div>
+      <span class="eyebrow">Meet the Founder</span>
+      <h2>Atugonza Tuhaise</h2>
+      <h3>Founder and Chief Executive Officer</h3>
+
+      <p>
+        Green Circular Lab grew from a vision to help young people
+        and underserved communities access opportunities through
+        technology, environmental action and entrepreneurship.
+      </p>
+
+      <p>
+        The founder's vision is to encourage young people to become
+        creators of solutions and active contributors to sustainable
+        community development.
+      </p>
+    </div>
+  </section>
+
+  <!-- BEGINNING -->
+
+  <section class="story-section">
+    <span class="eyebrow">Where It Began</span>
+    <h2>From an Idea to a Community Vision</h2>
+
+    <p>
+      The journey began with an interest in physics, technology
+      and the possibilities they could create for African communities.
+      The early initiative was called AFRIPHYSTEC, meaning African
+      Physics and Technology. Its guiding idea was to break barriers
+      in physics and technology.
+    </p>
+
+    <p>
+      The founder believed that young people should not be limited
+      by a lack of access to technology, practical skills, learning
+      opportunities and resources. This early vision became the
+      foundation for a broader community-focused initiative.
+    </p>
+  </section>
+
+  <!-- TRANSFORMATION -->
+
+  <section class="story-section">
+    <span class="eyebrow">The Transformation</span>
+    <h2>Why Green Circular Lab Was Created</h2>
+
+    <p>
+      As the vision developed, it became clear that technology
+      could work together with environmental protection,
+      entrepreneurship and community development. This broader
+      direction led to the development of Green Circular Lab (GBL).
+    </p>
+
+    <p>
+      GBL brings these areas together with a focus on young people,
+      refugees and host communities, particularly in and around
+      Kyangwali Refugee Settlement in Kikuube District, Uganda.
+    </p>
+
+    <p>
+      Its developing priorities include digital skills, access to ICT,
+      environmental conservation, climate action, recycling,
+      innovation and youth entrepreneurship.
+    </p>
+  </section>
+
+  <!-- TIMELINE -->
+
+  <section class="timeline">
+    <span class="eyebrow">Our Journey</span>
+    <h2>Key Stages of the Vision</h2>
+
+    <div class="timeline-item">
+      <h3>1. The Initial Idea</h3>
+      <p>
+        An interest in physics and technology inspired the idea
+        of breaking barriers and expanding opportunities for
+        young people.
+      </p>
+    </div>
+
+    <div class="timeline-item">
+      <h3>2. AFRIPHYSTEC</h3>
+      <p>
+        The early initiative took shape under the name
+        African Physics and Technology (AFRIPHYSTEC).
+      </p>
+    </div>
+
+    <div class="timeline-item">
+      <h3>3. A Broader Vision</h3>
+      <p>
+        The vision expanded to include environmental sustainability,
+        entrepreneurship and community development.
+      </p>
+    </div>
+
+    <div class="timeline-item">
+      <h3>4. Green Circular Lab</h3>
+      <p>
+        Green Circular Lab emerged as the broader initiative,
+        working towards opportunities for youth, refugees
+        and host communities.
+      </p>
+    </div>
+
+    <div class="timeline-item">
+      <h3>5. Building for the Future</h3>
+      <p>
+        GBL is developing its organisational systems, programmes
+        and partnerships while working towards formal registration.
+      </p>
+    </div>
+  </section>
+
+  <!-- FOUNDER'S VISION -->
+
+  <section class="quote">
+    “Young people should not only be beneficiaries of development;
+    they should also be creators of solutions.”
+
+    <strong>— The Vision Behind Green Circular Lab</strong>
+  </section>
+
+  <!-- FUTURE -->
+
+  <section class="story-section">
+    <span class="eyebrow">Looking Ahead</span>
+    <h2>A Vision Beyond One Person</h2>
+
+    <p>
+      The founder's ambition is for Green Circular Lab to grow
+      into a sustainable, accountable and community-driven
+      initiative that connects technology, environmental
+      responsibility and economic opportunity.
+    </p>
+
+    <p>
+      The journey is still developing. GBL is working to strengthen
+      its capacity, build meaningful partnerships and create
+      practical opportunities for communities.
+    </p>
+  </section>
+
+  <!-- ONLINE PRESENCE -->
+
+  <section class="story-section" id="online-presence">
+    <span class="eyebrow">Connect Online</span>
+    <h2>Find Green Circular Lab Across the Web</h2>
+
+    <p>
+      Follow our journey, discover our work and connect with
+      Green Circular Lab through our public online platforms.
+    </p>
+
+    <div class="online-links">
+
+      <a href="https://tuhaiseatugonza4-gif.github.io/gbl-website/"
+         target="_blank" rel="noopener noreferrer">
+        <span>🌍</span>
+        <strong>Official Website</strong>
+        <small>Explore GBL and its programmes</small>
+      </a>
+
+      <a href="https://www.instagram.com/green.circular.lab/"
+         target="_blank" rel="noopener noreferrer">
+        <span>📸</span>
+        <strong>Instagram</strong>
+        <small>Follow our updates and activities</small>
+      </a>
+
+      <a href="https://www.facebook.com/AFRIPHYSTEC.ORG/"
+         target="_blank" rel="noopener noreferrer">
+        <span>📘</span>
+        <strong>Facebook</strong>
+        <small>Our legacy AFRIPHYSTEC page</small>
+      </a>
+
+      <a href="https://kushlink.org/ngos/green-circular-lab-gbl"
+         target="_blank" rel="noopener noreferrer">
+        <span>🤝</span>
+        <strong>KushLink Organisation Profile</strong>
+        <small>View our organisation profile</small>
+      </a>
+
+      <a href="https://kushlink.org/opportunities/empowering-african-youth-and-vulnerable-communities-through-green-innovation-ict-and-entrepreneurship"
+         target="_blank" rel="noopener noreferrer">
+        <span>🌱</span>
+        <strong>Partnership Opportunity</strong>
+        <small>Explore collaboration opportunities</small>
+      </a>
+
+      <a href="https://kushlink.org/opportunities/seeking-funding-and-strategic-partners-for-youth-digital-innovation-and-community-development-in-kyangwali-uganda"
+         target="_blank" rel="noopener noreferrer">
+        <span>💡</span>
+        <strong>Funding and Strategic Partners</strong>
+        <small>Discover our partnership request</small>
+      </a>
+
+    </div>
+  </section>
+
+  <!-- CALL TO ACTION -->
+
+  <section class="cta">
+    <h2>Be Part of the Journey</h2>
+    <p>
+      Help build a greener, smarter and more inclusive future.
+    </p>
+    <a href="contact.html">Connect with GBL</a>
+  </section>
+
+</main>
+
+<footer>
+  <p><span>Green Circular Lab (GBL)</span></p>
+  <p>Building a Greener, Smarter and More Inclusive Future.</p>
+  <p>Email: tuhaiseatugonza4@gmail.com</p>
+  <p>© 2026 Green Circular Lab. All rights reserved.</p>
+</footer>
+
+</body>
+</html>
