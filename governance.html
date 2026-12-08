@@ -527,62 +527,99 @@ document.addEventListener("DOMContentLoaded", function() {
 });
 </script>
 
-<section id="beneficiary-counter-section" class="reveal">
-    <h2 class="section-title">Our Target Beneficiaries</h2>
+/* CENTRED BENEFICIARY COUNTERS */
+#beneficiary-counter-section {
+    width: 100%;
+    margin: 55px auto;
+    padding: 40px 20px;
+    text-align: center;
+    background: linear-gradient(135deg, #eaf5ec, #ffffff);
+    border-radius: 18px;
+}
 
-    <p class="beneficiary-intro">
-        Green Circular Lab aims to empower refugees and
-        surrounding host communities through environmental
-        conservation, ICT, innovation and entrepreneurship.
-        These are proposed programme targets.
-    </p>
+.beneficiary-intro {
+    max-width: 750px;
+    margin: 0 auto 30px;
+    text-align: center;
+}
 
-    <div class="beneficiary-grid">
+.beneficiary-grid {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: stretch;
+    gap: 22px;
+    max-width: 1050px;
+    margin: 0 auto;
+}
 
-        <article class="beneficiary-card">
-            <h3>Refugees</h3>
-            <div class="beneficiary-number" data-count="100">0</div>
-            <p>Target individuals</p>
-        </article>
+.beneficiary-card {
+    background: white;
+    width: 230px;
+    padding: 25px 18px;
+    border-radius: 15px;
+    box-shadow: 0 5px 18px #00000012;
+    text-align: center;
+    transition: transform .3s, box-shadow .3s;
+}
 
-        <article class="beneficiary-card">
-            <h3>Host-Community Members</h3>
-            <div class="beneficiary-number" data-count="100">0</div>
-            <p>Target individuals</p>
-        </article>
+.beneficiary-card:hover {
+    transform: translateY(-7px);
+    box-shadow: 0 9px 24px #00000020;
+}
 
-        <article class="beneficiary-card">
-            <h3>Youth</h3>
-            <div class="beneficiary-number" data-count="80">0</div>
-            <p>Target individuals</p>
-        </article>
+.beneficiary-card h3 {
+    color: #176b38;
+    font-size: 18px;
+    min-height: 48px;
+}
 
-        <article class="beneficiary-card">
-            <h3>Women and Girls</h3>
-            <div class="beneficiary-number" data-count="70">0</div>
-            <p>Target individuals</p>
-        </article>
+.beneficiary-number {
+    color: #176b38;
+    font-size: 43px;
+    font-weight: 800;
+    line-height: 1.3;
+    margin: 12px 0;
+    font-variant-numeric: tabular-nums;
+}
 
-        <article class="beneficiary-card">
-            <h3>Children and Learners</h3>
-            <div class="beneficiary-number" data-count="50">0</div>
-            <p>Target individuals</p>
-        </article>
+.beneficiary-card p,
+.beneficiary-total p {
+    color: #647368;
+    margin: 0;
+}
 
-    </div>
+.beneficiary-total {
+    background: #124d2b;
+    color: white;
+    max-width: 420px;
+    margin: 35px auto 20px;
+    padding: 25px;
+    border-radius: 15px;
+    text-align: center;
+}
 
-    <div class="beneficiary-total">
-        <h3>Combined Category Target</h3>
-        <div class="beneficiary-number" data-count="400">0</div>
-        <p>Planned category target entries</p>
-    </div>
+.beneficiary-total h3,
+.beneficiary-total .beneficiary-number,
+.beneficiary-total p {
+    color: white;
+}
 
-    <p class="beneficiary-note">
-        These are proposed targets. Some individuals may
-        belong to multiple categories. The combined figure
-        is not a count of unique people reached.
-    </p>
-</section>
+.beneficiary-note {
+    max-width: 750px;
+    margin: 20px auto 0;
+    font-size: 14px;
+    color: #66736a;
+}
 
-</body>
-</html>
+@media(max-width:600px) {
+    .beneficiary-card {
+        width: 100%;
+        max-width: 320px;
+    }
+
+    .beneficiary-number {
+        font-size: 36px;
+    }
+}
+
