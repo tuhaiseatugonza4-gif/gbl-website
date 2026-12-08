@@ -4,306 +4,140 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta name="description" content="Green Circular Lab programmes, ICT, climate action, publications, opportunities, transparency and policies.">
-<title>Programmes and Resources | Green Circular Lab</title>
+<meta name="description" content="Green Circular Lab programmes, digital learning, ICT, climate action and organisational resources.">
+<title>Programmes and Digital Learning | Green Circular Lab</title>
 
 <style>
 :root {
-  --green: #126b3a;
-  --dark: #083c25;
-  --light: #eaf5ed;
-  --gold: #d9a928;
-  --text: #26352c;
-  --white: #ffffff;
-  --muted: #66736b;
+  --green:#126b3a;
+  --dark:#083c25;
+  --light:#eaf5ed;
+  --gold:#d9a928;
+  --text:#26352c;
+  --white:#fff;
+  --muted:#66736b;
 }
-
-* {
-  box-sizing: border-box;
-  scroll-behavior: smooth;
+*{box-sizing:border-box;scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:Arial,Helvetica,sans-serif;
+  color:var(--text);
+  background:#f7faf7;
+  line-height:1.7;
 }
-
-body {
-  margin: 0;
-  font-family: Arial, Helvetica, sans-serif;
-  color: var(--text);
-  background: #f7faf7;
-  line-height: 1.7;
+header{
+  background:var(--dark);
+  color:white;
+  padding:24px 6%;
 }
-
-/* HEADER */
-header {
-  background: var(--dark);
-  color: white;
-  padding: 24px 6%;
+.brand{display:flex;align-items:center;gap:16px}
+.brand img{
+  width:75px;height:75px;
+  object-fit:contain;background:white;
+  border-radius:50%;padding:4px;
 }
-
-.brand {
-  display: flex;
-  align-items: center;
-  gap: 16px;
+.brand h1{margin:0;font-size:25px}
+.brand p{margin:3px 0 0;color:#d8eadd}
+nav{
+  position:sticky;top:0;z-index:100;
+  background:white;padding:12px 4%;
+  display:flex;flex-wrap:wrap;
+  justify-content:center;gap:7px;
+  box-shadow:0 3px 12px #00000018;
 }
-
-.brand img {
-  width: 75px;
-  height: 75px;
-  object-fit: contain;
-  background: white;
-  border-radius: 50%;
-  padding: 4px;
+nav a{
+  text-decoration:none;color:var(--dark);
+  padding:8px 11px;border-radius:20px;
+  font-size:12px;font-weight:bold;
 }
-
-.brand h1 {
-  margin: 0;
-  font-size: 25px;
-}
-
-.brand p {
-  margin: 3px 0 0;
-  color: #d8eadd;
-}
-
-/* NAVIGATION */
-nav {
-  position: sticky;
-  top: 0;
-  z-index: 100;
-  background: white;
-  padding: 12px 4%;
-  display: flex;
-  flex-wrap: wrap;
-  justify-content: center;
-  gap: 7px;
-  box-shadow: 0 3px 12px #00000018;
-}
-
-nav a {
-  text-decoration: none;
-  color: var(--dark);
-  padding: 8px 11px;
-  border-radius: 20px;
-  font-size: 12px;
-  font-weight: bold;
-}
-
-nav a:hover,
-nav a:focus {
-  background: var(--green);
-  color: white;
-}
-
-/* HERO */
-.hero {
+nav a:hover{background:var(--green);color:white}
+.hero{
   background:
-    linear-gradient(rgba(4, 49, 27, 0.83), rgba(4, 49, 27, 0.88)),
+    linear-gradient(rgba(4,49,27,.83),rgba(4,49,27,.88)),
     url("71524e65-faf4-4ef9-8142-33589bf67452.png");
-  background-size: cover;
-  background-position: center;
-  background-repeat: no-repeat;
-  color: white;
-  text-align: center;
-  padding: 90px 7%;
+  background-size:cover;background-position:center;
+  color:white;text-align:center;padding:90px 7%;
 }
-
-.hero h2 {
-  font-size: clamp(30px, 5vw, 48px);
-  margin: 0 0 15px;
-}
-
-.hero p {
-  max-width: 780px;
-  margin: auto;
-  font-size: 18px;
-}
-
-.hero .tagline {
-  color: #f3d779;
-  font-weight: bold;
-  margin-top: 18px;
-}
-
-/* CONTENT */
-.container {
-  width: min(1100px, 90%);
-  margin: auto;
-}
-
-/* CEO PHOTO BACKGROUND ON ALL 11 SECTIONS */
-section {
-  position: relative;
-  isolation: isolate;
-  padding: 65px 0;
-  scroll-margin-top: 100px;
+.hero h2{font-size:clamp(30px,5vw,48px);margin:0 0 15px}
+.hero p{max-width:780px;margin:auto;font-size:18px}
+.hero .tagline{color:#f3d779;font-weight:bold;margin-top:18px}
+.container{width:min(1100px,90%);margin:auto}
+section{
+  position:relative;isolation:isolate;
+  padding:65px 0;scroll-margin-top:100px;
   background-image:
-    linear-gradient(
-      rgba(255, 255, 255, 0.84),
-      rgba(255, 255, 255, 0.88)
-    ),
+    linear-gradient(rgba(255,255,255,.84),rgba(255,255,255,.88)),
     url("71524e65-faf4-4ef9-8142-33589bf67452.png");
-  background-size: cover;
-  background-position: center;
-  background-repeat: no-repeat;
-  background-attachment: fixed;
+  background-size:cover;background-position:center;
+  background-repeat:no-repeat;background-attachment:fixed;
 }
-
-/* CONTENT ABOVE THE BACKGROUND */
-section > .container {
-  position: relative;
-  z-index: 1;
+section>.container{position:relative;z-index:1}
+.section-heading{text-align:center;margin-bottom:35px}
+.section-heading h2{color:var(--green);font-size:30px;margin-bottom:8px}
+.section-heading p{color:var(--muted);max-width:760px;margin:auto}
+.grid{
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(240px,1fr));
+  gap:20px;
 }
-
-/* SECTION HEADINGS */
-.section-heading {
-  text-align: center;
-  margin-bottom: 35px;
+.card{
+  background:rgba(255,255,255,.95);
+  border:1px solid #dce8df;border-radius:13px;
+  padding:24px;box-shadow:0 5px 18px #123c2515;
 }
-
-.section-heading h2 {
-  color: var(--green);
-  font-size: 30px;
-  margin-bottom: 8px;
+.card h3{color:var(--green);margin-top:0}
+.notice{
+  background:rgba(234,245,237,.97);
+  border-left:5px solid var(--green);
+  padding:18px 22px;border-radius:7px;margin:22px 0;
 }
-
-.section-heading p {
-  color: var(--muted);
-  max-width: 760px;
-  margin: auto;
+.button{
+  display:inline-block;background:var(--green);
+  color:white;text-decoration:none;
+  padding:12px 22px;border-radius:6px;
+  font-weight:bold;margin-top:10px;border:0;
+  cursor:pointer;
 }
-
-/* CARDS */
-.grid {
-  display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
-  gap: 20px;
+.button:hover{background:var(--dark)}
+.hero .button{background:var(--gold);color:var(--dark)}
+ul{padding-left:22px}
+li{margin-bottom:8px}
+details{
+  background:white;padding:16px 20px;
+  margin:12px 0;border:1px solid #e1e9e2;
+  border-radius:8px;
 }
-
-.card {
-  background: rgba(255, 255, 255, 0.94);
-  border: 1px solid #dce8df;
-  border-radius: 13px;
-  padding: 24px;
-  box-shadow: 0 5px 18px #123c2515;
-  backdrop-filter: blur(3px);
+summary{cursor:pointer;color:var(--green);font-weight:bold}
+.top-link{
+  display:block;text-align:right;margin-top:25px;
+  color:var(--green);font-weight:bold;text-decoration:none;
 }
-
-.card h3 {
-  color: var(--green);
-  margin-top: 0;
+.resource-link{
+  display:block;padding:12px;margin:10px 0;
+  background:white;border:1px solid #dce8df;
+  border-radius:7px;color:var(--green);
+  text-decoration:none;font-weight:bold;
 }
-
-/* NOTICE */
-.notice {
-  background: rgba(234, 245, 237, 0.96);
-  border-left: 5px solid var(--green);
-  padding: 18px 22px;
-  border-radius: 7px;
-  margin: 22px 0;
+.resource-link:hover{background:var(--light)}
+footer{
+  background:var(--dark);color:white;
+  text-align:center;padding:35px 6%;
 }
-
-/* BUTTONS */
-.button {
-  display: inline-block;
-  background: var(--green);
-  color: white;
-  text-decoration: none;
-  padding: 12px 22px;
-  border-radius: 6px;
-  font-weight: bold;
-  margin-top: 10px;
-}
-
-.button:hover {
-  background: var(--dark);
-}
-
-.hero .button {
-  background: var(--gold);
-  color: var(--dark);
-}
-
-ul {
-  padding-left: 22px;
-}
-
-li {
-  margin-bottom: 8px;
-}
-
-details {
-  background: white;
-  padding: 16px 20px;
-  margin: 12px 0;
-  border: 1px solid #e1e9e2;
-  border-radius: 8px;
-}
-
-summary {
-  cursor: pointer;
-  color: var(--green);
-  font-weight: bold;
-}
-
-.top-link {
-  display: block;
-  text-align: right;
-  margin-top: 25px;
-  color: var(--green);
-  font-weight: bold;
-  text-decoration: none;
-}
-
-/* FOOTER */
-footer {
-  background: var(--dark);
-  color: white;
-  text-align: center;
-  padding: 35px 6%;
-}
-
-footer a {
-  color: #f3d779;
-  text-decoration: none;
-}
-
-footer a:hover {
-  text-decoration: underline;
-}
-
-/* MOBILE RESPONSIVENESS */
-@media(max-width: 600px) {
-  .brand h1 {
-    font-size: 19px;
-  }
-
-  .brand img {
-    width: 58px;
-    height: 58px;
-  }
-
-  nav {
-    justify-content: flex-start;
-  }
-
-  nav a {
-    font-size: 11px;
-    padding: 7px 9px;
-  }
-
-  section {
-    padding: 45px 0;
-    background-attachment: scroll;
-  }
-
-  .hero {
-    padding: 65px 6%;
-  }
+footer a{color:#f3d779;text-decoration:none}
+footer a:hover{text-decoration:underline}
+@media(max-width:600px){
+  .brand h1{font-size:19px}
+  .brand img{width:58px;height:58px}
+  nav{justify-content:flex-start}
+  nav a{font-size:11px;padding:7px 9px}
+  section{padding:45px 0;background-attachment:scroll}
+  .hero{padding:65px 6%}
 }
 </style>
 </head>
 
 <body id="top">
 
-<!-- HEADER -->
 <header>
   <div class="brand">
     <img src="IMG-20261110-WA0007.jpg" alt="Green Circular Lab official logo">
@@ -314,7 +148,6 @@ footer a:hover {
   </div>
 </header>
 
-<!-- NAVIGATION -->
 <nav aria-label="Page sections">
   <a href="#programmes">Programmes</a>
   <a href="#ict">ICT Centre</a>
@@ -327,67 +160,55 @@ footer a:hover {
   <a href="#monitoring">Monitoring & Evaluation</a>
   <a href="#reports">Annual Reports</a>
   <a href="#environment">Environmental Policy</a>
+  <a href="#learning">Online Learning</a>
 </nav>
 
-<!-- HERO -->
 <div class="hero">
   <h2>Our Programmes & Resources</h2>
   <p>
     Discover Green Circular Lab's programme priorities, community development
-    vision, environmental commitments, policies and opportunities for
-    collaboration.
+    vision, environmental commitments, policies and learning opportunities.
   </p>
-  <p class="tagline">
-    Innovating Today for a Greener and Better Tomorrow.
-  </p>
+  <p class="tagline">Innovating Today for a Greener and Better Tomorrow.</p>
   <a class="button" href="#programmes">Explore Our Work</a>
 </div>
 
 <!-- 1. PROGRAMMES -->
 <section id="programmes">
 <div class="container">
-
   <div class="section-heading">
     <h2>01. Our Programmes</h2>
     <p>Our programme priorities respond to the needs and opportunities of young people, refugees and host communities.</p>
   </div>
-
   <div class="grid">
     <div class="card">
       <h3>Digital Innovation and ICT Programme (DIIP)</h3>
       <p>Promoting digital literacy, computer skills, technology awareness and practical digital opportunities for young people.</p>
     </div>
-
     <div class="card">
       <h3>Environmental Conservation</h3>
       <p>Encouraging responsible environmental practices, community awareness, waste reduction and protection of natural resources.</p>
     </div>
-
     <div class="card">
       <h3>Climate Action</h3>
       <p>Supporting community understanding of climate change and encouraging practical local climate action.</p>
     </div>
-
     <div class="card">
       <h3>Youth Entrepreneurship</h3>
       <p>Encouraging creativity, innovation, enterprise development and practical problem-solving among young people.</p>
     </div>
-
     <div class="card">
       <h3>Community Empowerment</h3>
       <p>Promoting inclusion, learning and participation among refugee and host communities.</p>
     </div>
-
     <div class="card">
       <h3>Technology for Development</h3>
       <p>Exploring how accessible technology can help communities respond to social, economic and environmental challenges.</p>
     </div>
   </div>
-
   <div class="notice">
     <strong>Programme status:</strong> These are GBL's programme priorities and development areas. Activities will be implemented progressively as resources, approvals and partnerships become available.
   </div>
-
   <a class="top-link" href="#top">↑ Back to top</a>
 </div>
 </section>
@@ -395,40 +216,32 @@ footer a:hover {
 <!-- 2. ICT CENTRE -->
 <section id="ict">
 <div class="container">
-
   <div class="section-heading">
     <h2>02. Community ICT Centre</h2>
     <p>Expanding access to digital learning and technology opportunities.</p>
   </div>
-
   <div class="grid">
     <div class="card">
       <h3>Digital Skills Training</h3>
       <p>Planned introductory computer training, typing, document preparation, internet use and digital literacy.</p>
     </div>
-
     <div class="card">
       <h3>Access to Computers</h3>
       <p>Developing a community-based learning space where young people can access computers and practise digital skills.</p>
     </div>
-
     <div class="card">
       <h3>Online Learning</h3>
       <p>Supporting access to educational resources, online courses and digital learning opportunities.</p>
     </div>
-
     <div class="card">
       <h3>Technology and Innovation</h3>
       <p>Encouraging young people to explore technology, innovation and solutions to community challenges.</p>
     </div>
   </div>
-
   <div class="notice">
     <strong>Development priority:</strong> GBL is seeking resources to establish a community ICT centre, including five computers and a suitable learning space. The centre is not yet operational.
   </div>
-
   <a class="button" href="mailto:tuhaiseatugonza4@gmail.com?subject=Support%20the%20GBL%20ICT%20Centre">Support the ICT Centre</a>
-
   <a class="top-link" href="#top">↑ Back to top</a>
 </div>
 </section>
@@ -436,38 +249,19 @@ footer a:hover {
 <!-- 3. CLIMATE ACTION -->
 <section id="climate">
 <div class="container">
-
   <div class="section-heading">
     <h2>03. Climate Action</h2>
     <p>Building environmental awareness and encouraging community-led climate solutions.</p>
   </div>
-
   <div class="grid">
-    <div class="card">
-      <h3>Environmental Awareness</h3>
-      <p>Promoting understanding of climate change, environmental protection and sustainable living.</p>
-    </div>
-
-    <div class="card">
-      <h3>Waste Management</h3>
-      <p>Encouraging waste separation, recycling, reuse and responsible waste disposal.</p>
-    </div>
-
-    <div class="card">
-      <h3>Tree Growing</h3>
-      <p>Promoting responsible tree-growing initiatives and community participation in restoring green spaces.</p>
-    </div>
-
-    <div class="card">
-      <h3>Youth Climate Leadership</h3>
-      <p>Encouraging young people to participate in environmental education and local climate initiatives.</p>
-    </div>
+    <div class="card"><h3>Environmental Awareness</h3><p>Promoting understanding of climate change, environmental protection and sustainable living.</p></div>
+    <div class="card"><h3>Waste Management</h3><p>Encouraging waste separation, recycling, reuse and responsible waste disposal.</p></div>
+    <div class="card"><h3>Tree Growing</h3><p>Promoting responsible tree-growing initiatives and community participation in restoring green spaces.</p></div>
+    <div class="card"><h3>Youth Climate Leadership</h3><p>Encouraging young people to participate in environmental education and local climate initiatives.</p></div>
   </div>
-
   <div class="notice">
     GBL aims to develop practical climate activities in Kyangwali Refugee Settlement and surrounding host communities, subject to resources and community engagement.
   </div>
-
   <a class="top-link" href="#top">↑ Back to top</a>
 </div>
 </section>
@@ -475,35 +269,19 @@ footer a:hover {
 <!-- 4. PUBLICATIONS -->
 <section id="publications">
 <div class="container">
-
   <div class="section-heading">
     <h2>04. Publications & Knowledge Resources</h2>
     <p>A space for sharing GBL's learning materials, programme information and approved publications.</p>
   </div>
-
   <div class="grid">
-    <div class="card">
-      <h3>Programme Updates</h3>
-      <p>Updates about programme development, activities and organisational progress will be published when available.</p>
-    </div>
-
-    <div class="card">
-      <h3>Learning Materials</h3>
-      <p>Educational resources on digital skills, entrepreneurship and environmental awareness.</p>
-    </div>
-
-    <div class="card">
-      <h3>Research and Learning</h3>
-      <p>Knowledge and lessons from community engagement, research and programme implementation.</p>
-    </div>
+    <div class="card"><h3>Programme Updates</h3><p>Updates about programme development, activities and organisational progress will be published when available.</p></div>
+    <div class="card"><h3>Learning Materials</h3><p>Educational resources on digital skills, entrepreneurship and environmental awareness.</p></div>
+    <div class="card"><h3>Research and Learning</h3><p>Knowledge and lessons from community engagement, research and programme implementation.</p></div>
   </div>
-
   <div class="notice">
     No publication is presented as an existing research report unless it has been completed and approved by GBL.
   </div>
-
   <a class="button" href="mailto:tuhaiseatugonza4@gmail.com?subject=GBL%20Publications">Request Information</a>
-
   <a class="top-link" href="#top">↑ Back to top</a>
 </div>
 </section>
@@ -511,40 +289,20 @@ footer a:hover {
 <!-- 5. CAREERS -->
 <section id="careers">
 <div class="container">
-
   <div class="section-heading">
     <h2>05. Careers & Opportunities</h2>
     <p>Opportunities to contribute to a greener, smarter and more inclusive future.</p>
   </div>
-
   <div class="grid">
-    <div class="card">
-      <h3>Volunteering</h3>
-      <p>People interested in contributing skills, time and ideas to GBL's mission can express their interest.</p>
-    </div>
-
-    <div class="card">
-      <h3>Internships</h3>
-      <p>GBL aims to explore learning and practical experience opportunities as its capacity develops.</p>
-    </div>
-
-    <div class="card">
-      <h3>Employment</h3>
-      <p>Any future vacancies will be communicated through official GBL channels.</p>
-    </div>
-
-    <div class="card">
-      <h3>Community Participation</h3>
-      <p>Community members can express interest in participating in future activities and initiatives.</p>
-    </div>
+    <div class="card"><h3>Volunteering</h3><p>People interested in contributing skills, time and ideas to GBL's mission can express their interest.</p></div>
+    <div class="card"><h3>Internships</h3><p>GBL aims to explore learning and practical experience opportunities as its capacity develops.</p></div>
+    <div class="card"><h3>Employment</h3><p>Any future vacancies will be communicated through official GBL channels.</p></div>
+    <div class="card"><h3>Community Participation</h3><p>Community members can express interest in participating in future activities and initiatives.</p></div>
   </div>
-
   <div class="notice">
     <strong>Current vacancy notice:</strong> No confirmed job vacancies are being advertised on this page.
   </div>
-
   <a class="button" href="mailto:tuhaiseatugonza4@gmail.com?subject=GBL%20Volunteer%20Interest">Express Interest</a>
-
   <a class="top-link" href="#top">↑ Back to top</a>
 </div>
 </section>
@@ -552,40 +310,20 @@ footer a:hover {
 <!-- 6. TRANSPARENCY -->
 <section id="transparency">
 <div class="container">
-
   <div class="section-heading">
     <h2>06. Transparency & Accountability</h2>
     <p>Building trust through responsible leadership, honest communication and proper use of resources.</p>
   </div>
-
   <div class="grid">
-    <div class="card">
-      <h3>Financial Accountability</h3>
-      <p>GBL aims to maintain appropriate financial records and account for resources received and used.</p>
-    </div>
-
-    <div class="card">
-      <h3>Responsible Governance</h3>
-      <p>Organisational decisions should follow the applicable governance arrangements and approved procedures.</p>
-    </div>
-
-    <div class="card">
-      <h3>Open Communication</h3>
-      <p>GBL seeks to communicate honestly with communities, supporters and stakeholders.</p>
-    </div>
-
-    <div class="card">
-      <h3>Responsible Fundraising</h3>
-      <p>Funds and donations should be used for their stated purposes and handled responsibly.</p>
-    </div>
+    <div class="card"><h3>Financial Accountability</h3><p>GBL aims to maintain appropriate financial records and account for resources received and used.</p></div>
+    <div class="card"><h3>Responsible Governance</h3><p>Organisational decisions should follow the applicable governance arrangements and approved procedures.</p></div>
+    <div class="card"><h3>Open Communication</h3><p>GBL seeks to communicate honestly with communities, supporters and stakeholders.</p></div>
+    <div class="card"><h3>Responsible Fundraising</h3><p>Funds and donations should be used for their stated purposes and handled responsibly.</p></div>
   </div>
-
   <div class="notice">
     GBL is not yet registered; registration is in process. Organisational policies, financial statements and reports will be published when formally approved and available.
   </div>
-
   <a class="button" href="mailto:tuhaiseatugonza4@gmail.com?subject=Accountability%20Enquiry">Contact GBL</a>
-
   <a class="top-link" href="#top">↑ Back to top</a>
 </div>
 </section>
@@ -593,40 +331,20 @@ footer a:hover {
 <!-- 7. SAFEGUARDING -->
 <section id="safeguarding">
 <div class="container">
-
   <div class="section-heading">
     <h2>07. Safeguarding & Protection</h2>
     <p>Promoting safe, respectful and inclusive participation in GBL activities.</p>
   </div>
-
   <div class="grid">
-    <div class="card">
-      <h3>Protection from Harm</h3>
-      <p>GBL aims to prevent abuse, exploitation, harassment and all forms of harm in its activities.</p>
-    </div>
-
-    <div class="card">
-      <h3>Child Protection</h3>
-      <p>Children must be treated with dignity and protected from abuse, exploitation and unsafe practices.</p>
-    </div>
-
-    <div class="card">
-      <h3>Equal Treatment</h3>
-      <p>GBL promotes respect and inclusion regardless of background, disability, gender or community status.</p>
-    </div>
-
-    <div class="card">
-      <h3>Reporting Concerns</h3>
-      <p>Safeguarding concerns can be reported through the official GBL contact email for appropriate follow-up.</p>
-    </div>
+    <div class="card"><h3>Protection from Harm</h3><p>GBL aims to prevent abuse, exploitation, harassment and all forms of harm in its activities.</p></div>
+    <div class="card"><h3>Child Protection</h3><p>Children must be treated with dignity and protected from abuse, exploitation and unsafe practices.</p></div>
+    <div class="card"><h3>Equal Treatment</h3><p>GBL promotes respect and inclusion regardless of background, disability, gender or community status.</p></div>
+    <div class="card"><h3>Reporting Concerns</h3><p>Safeguarding concerns can be reported through the official GBL contact email for appropriate follow-up.</p></div>
   </div>
-
   <div class="notice">
     This page communicates GBL's safeguarding commitment. A complete formal safeguarding policy, reporting procedure and designated safeguarding arrangements must be approved before implementation.
   </div>
-
   <a class="button" href="mailto:tuhaiseatugonza4@gmail.com?subject=Safeguarding%20Concern">Report a Concern</a>
-
   <a class="top-link" href="#top">↑ Back to top</a>
 </div>
 </section>
@@ -634,38 +352,19 @@ footer a:hover {
 <!-- 8. HR POLICY -->
 <section id="hr">
 <div class="container">
-
   <div class="section-heading">
     <h2>08. Human Resources (HR) Policy</h2>
     <p>Promoting fairness, responsibility and professionalism in organisational work.</p>
   </div>
-
   <div class="grid">
-    <div class="card">
-      <h3>Fair Recruitment</h3>
-      <p>Future recruitment should be based on relevant skills, qualifications, fairness and equal opportunity.</p>
-    </div>
-
-    <div class="card">
-      <h3>Professional Conduct</h3>
-      <p>Team members and volunteers are expected to act respectfully, honestly and responsibly.</p>
-    </div>
-
-    <div class="card">
-      <h3>Equal Opportunity</h3>
-      <p>GBL seeks to provide fair opportunities without discrimination.</p>
-    </div>
-
-    <div class="card">
-      <h3>Staff Development</h3>
-      <p>GBL aims to encourage learning, skills development and responsible leadership.</p>
-    </div>
+    <div class="card"><h3>Fair Recruitment</h3><p>Future recruitment should be based on relevant skills, qualifications, fairness and equal opportunity.</p></div>
+    <div class="card"><h3>Professional Conduct</h3><p>Team members and volunteers are expected to act respectfully, honestly and responsibly.</p></div>
+    <div class="card"><h3>Equal Opportunity</h3><p>GBL seeks to provide fair opportunities without discrimination.</p></div>
+    <div class="card"><h3>Staff Development</h3><p>GBL aims to encourage learning, skills development and responsible leadership.</p></div>
   </div>
-
   <div class="notice">
     This is an overview of HR principles, not a substitute for a formally approved HR policy manual, employment contracts or applicable Ugandan labour requirements.
   </div>
-
   <a class="top-link" href="#top">↑ Back to top</a>
 </div>
 </section>
@@ -673,38 +372,19 @@ footer a:hover {
 <!-- 9. MONITORING AND EVALUATION -->
 <section id="monitoring">
 <div class="container">
-
   <div class="section-heading">
     <h2>09. Monitoring, Evaluation & Learning</h2>
     <p>Learning from activities, tracking progress and improving programme quality.</p>
   </div>
-
   <div class="grid">
-    <div class="card">
-      <h3>Planning</h3>
-      <p>Establishing clear objectives, expected results, activities and indicators before implementation.</p>
-    </div>
-
-    <div class="card">
-      <h3>Monitoring</h3>
-      <p>Tracking activities, participation, outputs, challenges and progress using appropriate records.</p>
-    </div>
-
-    <div class="card">
-      <h3>Evaluation</h3>
-      <p>Assessing programme relevance, effectiveness, outcomes and opportunities for improvement.</p>
-    </div>
-
-    <div class="card">
-      <h3>Learning</h3>
-      <p>Using feedback and lessons learned to strengthen future programme planning and delivery.</p>
-    </div>
+    <div class="card"><h3>Planning</h3><p>Establishing clear objectives, expected results, activities and indicators before implementation.</p></div>
+    <div class="card"><h3>Monitoring</h3><p>Tracking activities, participation, outputs, challenges and progress using appropriate records.</p></div>
+    <div class="card"><h3>Evaluation</h3><p>Assessing programme relevance, effectiveness, outcomes and opportunities for improvement.</p></div>
+    <div class="card"><h3>Learning</h3><p>Using feedback and lessons learned to strengthen future programme planning and delivery.</p></div>
   </div>
-
   <div class="notice">
     GBL intends to develop monitoring and evaluation tools appropriate to each programme. Results and beneficiary figures will only be published when supported by verified records.
   </div>
-
   <a class="top-link" href="#top">↑ Back to top</a>
 </div>
 </section>
@@ -712,25 +392,19 @@ footer a:hover {
 <!-- 10. ANNUAL REPORTS -->
 <section id="reports">
 <div class="container">
-
   <div class="section-heading">
     <h2>10. Annual Reports</h2>
     <p>Organisational progress, activities, financial information and lessons learned.</p>
   </div>
-
   <div class="card">
     <h3>Reports Library</h3>
     <p>Approved annual reports will be made available here as they are produced.</p>
-
     <div class="notice">
       <strong>Publication status:</strong> No approved annual report is currently listed on this page.
     </div>
-
     <p>For enquiries about organisational reporting, contact GBL directly.</p>
-
     <a class="button" href="mailto:tuhaiseatugonza4@gmail.com?subject=Annual%20Reports%20Enquiry">Request Report Information</a>
   </div>
-
   <a class="top-link" href="#top">↑ Back to top</a>
 </div>
 </section>
@@ -738,15 +412,12 @@ footer a:hover {
 <!-- 11. ENVIRONMENTAL POLICY -->
 <section id="environment">
 <div class="container">
-
   <div class="section-heading">
     <h2>11. Environmental Policy</h2>
     <p>Our commitment to environmental responsibility and sustainable community development.</p>
   </div>
-
   <div class="card">
     <h3>Our Environmental Commitments</h3>
-
     <ul>
       <li>Promote environmental awareness and responsible community participation.</li>
       <li>Encourage waste reduction, reuse and recycling.</li>
@@ -757,49 +428,169 @@ footer a:hover {
       <li>Promote youth leadership in environmental conservation and climate action.</li>
     </ul>
   </div>
-
   <div class="notice">
     This webpage summarises GBL's environmental commitments. A formal environmental policy should be reviewed and approved through the organisation's governance process.
   </div>
+  <a class="top-link" href="#top">↑ Back to top</a>
+</div>
+</section>
+
+<!-- 12. GBL DIGITAL LEARNING HUB -->
+<section id="learning">
+<div class="container">
+
+  <div class="section-heading">
+    <h2>12. GBL Digital Learning Hub</h2>
+    <p>Learn. Innovate. Create. Build skills for a greener, smarter and more inclusive future.</p>
+  </div>
+
+  <div class="notice">
+    <strong>Welcome to the GBL Digital Learning Hub.</strong>
+    This initiative is designed to expand access to digital education and
+    practical knowledge for young people, refugees and host communities in
+    Kyangwali and beyond.
+  </div>
+
+  <div class="section-heading">
+    <h2>Explore Our Learning Areas</h2>
+    <p>Choose a learning pathway and access useful online learning resources.</p>
+  </div>
+
+  <div class="grid">
+    <div class="card">
+      <h3>💻 Computer Fundamentals</h3>
+      <p>Learn computer basics, typing, file management, internet use and digital literacy.</p>
+      <a class="button" href="https://alison.com/" target="_blank" rel="noopener">Start Learning</a>
+    </div>
+
+    <div class="card">
+      <h3>🌐 Web Development</h3>
+      <p>Explore HTML, CSS, website creation and the foundations of web development.</p>
+      <a class="button" href="https://www.w3schools.com/" target="_blank" rel="noopener">Start Learning</a>
+    </div>
+
+    <div class="card">
+      <h3>🚀 Entrepreneurship</h3>
+      <p>Discover business ideas, planning, innovation, financial literacy and enterprise development.</p>
+      <a class="button" href="https://www.life-global.org/" target="_blank" rel="noopener">Explore HP LIFE</a>
+    </div>
+
+    <div class="card">
+      <h3>🌱 Climate and Environment</h3>
+      <p>Understand climate change, waste management, environmental conservation and sustainability.</p>
+      <a class="button" href="https://www.uncclearn.org/" target="_blank" rel="noopener">Explore Courses</a>
+    </div>
+
+    <div class="card">
+      <h3>📊 Office Productivity</h3>
+      <p>Develop skills in documents, spreadsheets, presentations and digital collaboration.</p>
+      <a class="button" href="https://alison.com/" target="_blank" rel="noopener">Find Courses</a>
+    </div>
+
+    <div class="card">
+      <h3>🎯 Career Readiness</h3>
+      <p>Strengthen communication, CV writing, teamwork and employment readiness.</p>
+      <a class="button" href="https://www.coursera.org/" target="_blank" rel="noopener">Explore Courses</a>
+    </div>
+  </div>
+
+  <div class="section-heading" style="margin-top:45px">
+    <h2>Online Learning Platforms</h2>
+    <p>Access additional independent learning opportunities.</p>
+  </div>
+
+  <div class="grid">
+    <div class="card">
+      <h3>Coursera</h3>
+      <p>Online courses and professional learning from universities and organisations.</p>
+      <a class="button" href="https://www.coursera.org/" target="_blank" rel="noopener">Visit Coursera</a>
+    </div>
+
+    <div class="card">
+      <h3>Alison</h3>
+      <p>Online learning in business, technology and personal development.</p>
+      <a class="button" href="https://alison.com/" target="_blank" rel="noopener">Visit Alison</a>
+    </div>
+
+    <div class="card">
+      <h3>Khan Academy</h3>
+      <p>Free lessons and practice in academic subjects and essential skills.</p>
+      <a class="button" href="https://www.khanacademy.org/" target="_blank" rel="noopener">Visit Khan Academy</a>
+    </div>
+
+    <div class="card">
+      <h3>HP LIFE</h3>
+      <p>Practical business and digital skills courses for entrepreneurs and learners.</p>
+      <a class="button" href="https://www.life-global.org/" target="_blank" rel="noopener">Visit HP LIFE</a>
+    </div>
+
+    <div class="card">
+      <h3>W3Schools</h3>
+      <p>Learn web development and programming fundamentals through practical tutorials.</p>
+      <a class="button" href="https://www.w3schools.com/" target="_blank" rel="noopener">Visit W3Schools</a>
+    </div>
+
+    <div class="card">
+      <h3>UN CC:Learn</h3>
+      <p>Explore learning resources and courses on climate change and sustainable development.</p>
+      <a class="button" href="https://www.uncclearn.org/" target="_blank" rel="noopener">Visit UN CC:Learn</a>
+    </div>
+  </div>
+
+  <div class="section-heading" style="margin-top:45px">
+    <h2>Who Can Benefit?</h2>
+  </div>
+
+  <div class="grid">
+    <div class="card">
+      <h3>Young People</h3>
+      <p>Build skills for education, employment and innovation.</p>
+    </div>
+    <div class="card">
+      <h3>Refugees</h3>
+      <p>Expand access to learning and digital opportunities.</p>
+    </div>
+    <div class="card">
+      <h3>Host Communities</h3>
+      <p>Access useful knowledge and practical learning resources.</p>
+    </div>
+    <div class="card">
+      <h3>Women and Girls</h3>
+      <p>Encourage inclusive participation in technology and entrepreneurship.</p>
+    </div>
+  </div>
+
+  <div class="notice">
+    <strong>Development status:</strong> The links above lead to independent
+    learning providers. GBL does not own or certify their courses. GBL's own
+    learner accounts, course lessons, quizzes, progress records and certificates
+    will be introduced when its learning platform is developed and operational.
+  </div>
+
+  <a class="button" href="mailto:tuhaiseatugonza4@gmail.com?subject=GBL%20Digital%20Learning%20Hub">
+    Contact the Learning Hub
+  </a>
 
   <a class="top-link" href="#top">↑ Back to top</a>
 </div>
 </section>
 
-<!-- FOOTER -->
 <footer>
   <h2>GREEN CIRCULAR LAB (GBL)</h2>
-
   <p>Building a Greener, Smarter and More Inclusive Future.</p>
-
-  <p>
-    Serving communities in Kyangwali Refugee Settlement
-    and surrounding host communities, Uganda.
-  </p>
-
-  <p>
-    Email:
-    <a href="mailto:tuhaiseatugonza4@gmail.com">
-      tuhaiseatugonza4@gmail.com
-    </a>
-  </p>
-
+  <p>Serving communities in Kyangwali Refugee Settlement and surrounding host communities, Uganda.</p>
+  <p>Email: <a href="mailto:tuhaiseatugonza4@gmail.com">tuhaiseatugonza4@gmail.com</a></p>
   <p>
     <a href="index.html">Home</a> |
     <a href="about.html">About Us</a> |
     <a href="governance.html">Governance</a> |
     <a href="contact.html">Contact</a>
   </p>
-
-  <p>
-    © <span id="year"></span> Green Circular Lab.
-    All rights reserved.
-  </p>
+  <p>© <span id="year"></span> Green Circular Lab. All rights reserved.</p>
 </footer>
 
 <script>
-document.getElementById("year").textContent =
-  new Date().getFullYear();
+document.getElementById("year").textContent = new Date().getFullYear();
 </script>
 
 </body>
